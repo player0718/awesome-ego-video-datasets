@@ -1457,6 +1457,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - [Awesome-Egocentric](https://github.com/EgoAlpha/Awesome-Egocentric)
 - [awesome-egocentric-vision](https://github.com/Sid2697/awesome-egocentric-vision)
 - [Awesome-Egocentric-and-Exocentric-Vision](https://github.com/ayiyayi/Awesome-Egocentric-and-Exocentric-Vision)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — broader robotics guide with links to egocentric and ego-exo datasets.
 
 ## 🤝 Contributing
 
