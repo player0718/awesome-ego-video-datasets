@@ -972,6 +972,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | EgoTactile | 2026 | ~6 h / 768 clips / 63 objects | Grasp pressure from ego video | [Paper](https://arxiv.org/abs/2606.09243) | [Site](https://egotactile.github.io/) · [Code](https://github.com/Russell-Zeng/EgoTactile) · [HF](https://huggingface.co/datasets/HustleHard/EgoTactile) |
 | EgoDex-R | 2026 | 4.3M RGB-D frames / 5.6K seq. | Dexterous manipulation, hand-object pose | [Paper](https://arxiv.org/abs/2606.08057) | N/A |
 | HA-Ego-1K | 2026 | ~24 h / 484 multi-view clips | Manipulation, 6-cam ego + IMU | N/A | [HF](https://huggingface.co/datasets/humanarchive/HA-Ego-1K) |
+| Akuma London Car Service (Stereo) | 2026 | 33.3 min sample (4 eps), larger set licensed | Manipulation, stereo ego + IMU | N/A | [HF](https://huggingface.co/datasets/akumalondon/egocentric-car-service-stereo-sample) |
 | DexGloveHOI | 2026 | 3.5 h / 100K+ samples | Vision-IMU 3D hand tracking | [Paper](https://arxiv.org/abs/2605.21714) | N/A |
 | EgoTouch | 2026 | 1,891 episodes / 208 tasks | Tactile HOI, vision-to-touch | [Paper](https://arxiv.org/abs/2605.13083) | [HF](https://huggingface.co/datasets/zhenyuxie-zhzh/EgoTouch_hdf5) |
 | EgoEVHands | 2026 | 5,419 annotated seq. | Stereo event 3D hand pose, gesture | [Paper](https://arxiv.org/abs/2605.12297) | [GitHub](https://github.com/ZJUWang01/EgoEV-HandPose) |
@@ -1092,6 +1093,9 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - **HA-Ego-1K** (2026) — ~24 h of privacy-redacted six-camera + IMU egocentric video (484 multi-view clips across 22 real-world work scenarios such as workshops, construction, and factories) captured with the head-worn Human Archive GSI Cap for dexterous-manipulation and long-horizon task research; gated access (CC BY-NC 4.0), no paper yet.
   [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humanarchive.ai) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humanarchive/HA-Ego-1K)
+
+- **Akuma London Car Service (Stereo)** (2026) — Head-mounted global-shutter stereo fisheye video (2×1920×1080 @ 30 fps) of professional mechanics doing real car-service work, with ~474 Hz IMU and per-headset calibration; LeRobot format. Free CC BY-NC 4.0 sample; full collection under commercial licence. Includes one dental pilot episode.
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://akumalondon.com) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/akumalondon/egocentric-car-service-stereo-sample)
 
 - **DexGloveHOI** (2026) — 3.5 h / 100K+ synchronized egocentric vision-IMU samples with MoCap 3D hand-pose ground truth for dexterous hand-object interaction tracking; no official public data page was found.
   [![arXiv](https://img.shields.io/badge/arXiv-2605.21714-b31b1b.svg)](https://arxiv.org/abs/2605.21714)
