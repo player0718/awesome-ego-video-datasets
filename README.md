@@ -471,6 +471,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | EgoArgus | 2026 | 7,767 examples / 5 understanding scenarios | Modality-grounded assistance, intervention | [Paper](https://arxiv.org/abs/2608.25561) | [HF](https://huggingface.co/datasets/tommytyc/EgoArgus) |
 | CrossView | 2026 | ~6K questions / 4 domains | Multi-camera video QA | [Paper](https://arxiv.org/abs/2608.15539) | [Site](https://utaustin-swarmlab.github.io/CrossView/) |
 | EgoCross | 2026 | 798 clips / 957 QA | Cross-domain egocentric VideoQA | [Paper](https://arxiv.org/abs/2608.04589) | [Site](https://egocross-benchmark.github.io/) · [Code](https://github.com/EgoCross-Benchmark/EgoCrossCodes) |
+| Humyn Labs APAC Egocentric Residential Voiceover | 2026 | 10 clips / ~39 min / 430 caption cues | Narrated activity understanding, audio-visual | N/A | [HF](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Residential-Voiceover) |
 | HumanCLAW-Bench | 2026 | 1,218 episodes / 41 scenes | Closed-loop embodied action intelligence | [Paper](https://arxiv.org/abs/2607.27180) | [Site](https://human-claw.github.io/) · [HF](https://huggingface.co/datasets/HumanCLAW/HumanCLAW-HSSD) |
 | EgoSafe-Bench | 2026 | 3K clips / 12K evaluation samples | Visual safety, forensic reasoning | [Paper](https://arxiv.org/abs/2607.26518) | N/A |
 | VIABench | 2026 | 761 videos / 46.9 h / 14.5K annotations | Visual-impairment assistance | [Paper](https://arxiv.org/abs/2607.14660) | [GitHub](https://github.com/MCG-NJU/VIABench) · [HF](https://huggingface.co/datasets/MCG-NJU/VIABench) |
@@ -559,6 +560,9 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - **EgoCross** (2026) — 798 clips and 957 human-verified QA pairs across surgery, industrial assembly, extreme sports, and animal perspectives, designed to test cross-domain generalization beyond daily-life egocentric video.
   [![arXiv](https://img.shields.io/badge/arXiv-2608.04589-b31b1b.svg)](https://arxiv.org/abs/2608.04589) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egocross-benchmark.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/EgoCross-Benchmark/EgoCrossCodes) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/myuniverse/EgoCross)
+
+- **Humyn Labs APAC Egocentric Residential Voiceover** (2026) — 10 first-person household and retail task recordings (up to 4K) with spoken narration and timed WebVTT/ASS captions (308 narration and 122 sound-event cues); no speaker labels, word-level timings, or action segments (CC BY 4.0).
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Residential-Voiceover)
 
 - **HumanCLAW-Bench** (2026) — 1,218 long-horizon find–navigate–interact episodes across 41 simulated indoor scenes for evaluating whether VLMs can select and sequence actions from a continuously updated egocentric body view.
   [![arXiv](https://img.shields.io/badge/arXiv-2607.27180-b31b1b.svg)](https://arxiv.org/abs/2607.27180) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://human-claw.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/Human-CLAW/HumanCLAW) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/HumanCLAW/HumanCLAW-HSSD)
@@ -726,6 +730,8 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | RevalExo | 2026 | 27 participants / 5.1 h paired video–IMU | Locomotion modes, cross-population transfer | [Paper](https://arxiv.org/abs/2609.08090) | [Site](https://revalexo.github.io/) · [Code](https://github.com/revalexo/revalexo) · [Data](https://rdr.kuleuven.be/dataset.xhtml?persistentId=doi:10.48804/OWJOID) |
 | HUI360 | 2026 | 71 h captured / 11 h filtered / 1M annotations | Human-robot interaction anticipation | [Paper](https://arxiv.org/abs/2608.11051) | [Site](https://hucebot.github.io/hui360/) · [Code](https://github.com/hucebot/HUI360-Baselines) · [HF](https://huggingface.co/datasets/rlorlou/HUI360) |
 | EventKitchen | 2026 | 5.5 h / 10.8K action segments | Event-based action recognition, detection | [Paper](https://arxiv.org/abs/2608.04865) | [Site](https://chengmingf.github.io/EventKitchen.github.io/) · [Code](https://github.com/ChengmingF/EventKitchen_toolkit) |
+| Humyn Labs APAC Egocentric Monocular (Labeled) | 2026 | 12 clips / ~12 min / 252 segments | Verb–object action recognition, dense captioning | N/A | [HF](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Monocular-Labeled) |
+| Humyn Labs LATAM Egocentric Residential (IMU) | 2026 | 20 clips / ~39 min | Household activity recognition, video + IMU | N/A | [HF](https://huggingface.co/datasets/humyn-labs/LATAM-Egocentric-Residential-IMU) |
 | InterPet4D | 2026 | 6.8M frames / 13 dogs / 23 people | Human-pet interaction, motion generation | [Paper](https://arxiv.org/abs/2607.10287) | [Site](https://interactive-intelligence-lab.github.io/InterPet4D-Homepage/) |
 | EgoPolice | 2026 | 180+ h / 9 action classes | Body-camera action recognition, VideoQA | [Paper](https://arxiv.org/abs/2607.06468) | [GitHub](https://github.com/princetonvisualai/egopolice) |
 | ChildLens | 2026 | 108.58 h / 354 videos | Child activity analysis | [Paper](https://link.springer.com/article/10.3758/s13428-026-02982-6) | [Data](https://doi.org/10.17617/4.fe) |
@@ -801,6 +807,12 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - **EventKitchen** (2026) — 5.5 h of unscripted cooking from 10 participants in 13 kitchens, captured with stereo event cameras plus synchronized RGB, depth, and IMU and annotated with 10,762 action segments and 13,482 object boxes.
   [![arXiv](https://img.shields.io/badge/arXiv-2608.04865-b31b1b.svg)](https://arxiv.org/abs/2608.04865) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://chengmingf.github.io/EventKitchen.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/ChengmingF/EventKitchen_toolkit)
+
+- **Humyn Labs APAC Egocentric Monocular (Labeled)** (2026) — 12 one-minute clips of real work in industrial, hospitality, logistics, and retail settings (APAC), released as hand- and head-tracking renders rather than raw camera video, with 252 three-second segments labeled with verb, object, attributes, and a two-sentence caption (87 verbs); no train/test split (CC BY 4.0).
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Monocular-Labeled)
+
+- **Humyn Labs LATAM Egocentric Residential (IMU)** (2026) — 20 head-mounted clips of household chores (folding clothes, cleaning, gardening, dishes) from Brazil, Argentina, Venezuela, and Peru with ~100 Hz accelerometer and gyroscope; clip-level task and setting metadata only, and IMU is clip-accurate for 13 of 20 samples (CC BY 4.0).
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/LATAM-Egocentric-Residential-IMU)
 
 - **InterPet4D** (2026) — 6.8M synchronized multi-view and egocentric frames from 13 dogs of 11 breeds interacting with 23 people, with audio, segmentation, 2D/3D keypoints, and human, hand, and pet meshes.
   [![arXiv](https://img.shields.io/badge/arXiv-2607.10287-b31b1b.svg)](https://arxiv.org/abs/2607.10287) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://interactive-intelligence-lab.github.io/InterPet4D-Homepage/) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/ohicarip/interpet4d)
@@ -966,6 +978,8 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | EgoPHI force data | 2026 | 8 participants / 2 instrumented objects | 3D contact and force estimation | [Paper](https://arxiv.org/abs/2608.13014) | [Site](https://siplab.org/projects/EgoPHI) |
 | EMPIRE-651K | 2026 | 650,910 windows / 111 tasks | Bimanual hand-motion forecasting | [Paper](https://arxiv.org/abs/2608.22449) | [GitHub](https://github.com/wangwen-banban/EMPIRE) · [HF](https://huggingface.co/datasets/LBanBan/EMPIRE-651K) |
 | EgoAffordance | 2026 | 204K episodes / 17.2M affordances | Visual, grasp, trajectory affordances | [Paper](https://arxiv.org/abs/2608.05215) | [Site](https://ojh6404.github.io/vlaff/) |
+| Humyn Labs APAC Egocentric Stereo (Labeled) | 2026 | 12 clips / ~12 min | Stereo-depth HOI, action labels | N/A | [HF](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled) |
+| Humyn Labs Egocentric 3-Camera Array | 2026 | 3 tasks / ~61 min / 3 independently clocked views | Bimanual manipulation, video + IMU fusion | N/A | [HF](https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array) |
 | H-Tac | 2026 | 160 h / 135K episodes | Tactile-action pretraining | [Paper](https://arxiv.org/abs/2607.01067) | N/A |
 | EPIC-Contact | 2026 | 2.3K clips / 62.3K frames | In-the-wild 3D hand-object contact | [Paper](https://arxiv.org/abs/2606.30598) | [Site](https://sid2697.github.io/epic-contact/) |
 | HT-Bench | 2026 | 10M RGB / 7.8M tactile frames | Full-hand tactile representation | [Paper](https://arxiv.org/abs/2606.19161) | N/A |
@@ -1076,6 +1090,12 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - **EgoAffordance** (2026) — 204K egocentric manipulation episodes with 5.6M visual affordances and 11.6M grasp and trajectory affordances, automatically extracted in a shared 3D actionable representation for VLAff and robot transfer.
   [![arXiv](https://img.shields.io/badge/arXiv-2608.05215-b31b1b.svg)](https://arxiv.org/abs/2608.05215) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://ojh6404.github.io/vlaff/)
+
+- **Humyn Labs APAC Egocentric Stereo (Labeled)** (2026) — 12 one-minute head-mounted clips of real work across industrial, hospitality, logistics, and retail settings (APAC), with rectified side-by-side stereo RGB (1920×1080 per eye, 30 fps), depth-map videos, hand/head tracking renders, and 248 three-second action segments labeled with verb, object, attributes, and a caption (78 verbs); no audio, IMU, or camera calibration (CC BY 4.0).
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled)
+
+- **Humyn Labs Egocentric 3-Camera Array** (2026) — Three ~20-minute household and warehouse tasks (sort & repack, cooking, packing T-shirts) recorded simultaneously from head, left-wrist, and right-wrist cameras (1440×1080, 29.97 fps; 182.6 min of video), each with per-frame timestamps, ~1.6 kHz gyroscope, and ~200 Hz accelerometer. The cameras use independent clocks. Assuming a common start, their end-of-recording drift spans 19–33 ms. The release provides raw sensor data without action labels or camera calibration (CC BY 4.0).
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array)
 
 - **H-Tac** (2026) — 160 h of egocentric human videos with tactile/action data across 300+ tasks and 135K episodes, introduced for human-centric transferable tactile-action pretraining and future tactile prediction.
   [![arXiv](https://img.shields.io/badge/arXiv-2607.01067-b31b1b.svg)](https://arxiv.org/abs/2607.01067)
