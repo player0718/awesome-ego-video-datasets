@@ -2,34 +2,35 @@
 
 Thanks for helping improve this repository.
 
-This project now uses `README.md` as the single source of truth for datasets, benchmarks, surveys, and tooling. Keep additions concise, citable, and aligned with the existing seven-topic taxonomy.
+The [README](README.md#overview) groups datasets and benchmarks into eight research themes and also lists surveys and tools. Keep entries concise and link to their sources.
 
 ## What To Update
 
-When adding or editing an entry:
-
-1. Update the matching section in [`README.md`](README.md).
-2. Keep the dataset or benchmark name, year, and primary link consistent everywhere it appears.
-3. Use exactly one primary topic entry per dataset, and use italic cross-links in other relevant topics.
-4. Preserve the section ordering rule: flagship entries first, then newest to oldest.
+1. Choose the theme that matches the main training objective or evaluation task. For example, a benchmark that asks which step comes next belongs under Planning, Procedures & Assistance.
+2. Add each core dataset to its theme’s summary table and detailed entries, using the same name and date in both. Distinct data releases from one paper can have separate entries.
+3. Give each dataset or benchmark one primary theme. Add an italic *See also* reference in other relevant themes and link directly to the primary entry.
+4. Sort summary tables, detailed entries, benchmark tables, and Papers & Surveys from newest to oldest. Use alphabetical order for tied dates and keep starred entries in their chronological position.
 
 ## Entry Rules
 
 - Prefer official dataset, project, paper, benchmark, or code links.
 - Keep descriptions factual and compact.
-- Use badges in this order when available: `arXiv`, `Site`/`Project`, `Code`, `🤗`.
-- Do not create duplicate full entries for the same dataset across topics.
+- Order available badges as `arXiv`, `Site`/`Project`, `Code`, and `🤗`.
+- Use the publication date for the cited edition, the first submission date for an arXiv preprint, or the official data card or announcement date for a data release. Record only the verified precision (`YYYY-MM-DD`, `YYYY-MM`, or `YYYY`). Put a year-only entry after dated entries from that year, and a month-only entry after dated entries from that month.
+- For resources documented by a data card or project page alone, enter `N/A` in the Paper column and link to the official resource.
 - If a resource is not ego-only, say so directly in the description.
 
 ## Benchmarks
 
 - Add benchmarks in the `### Benchmarks built on these datasets` table inside the relevant topic section.
 - Use short capability labels and point to the official challenge, benchmark, or project page.
-- Keep benchmark rows sorted newest to oldest within the topic.
+- Place related robot-only and simulation-only policy evaluations in [Related robot and simulation benchmarks](README.md#robot-simulation-benchmarks), after the core Human-to-Robot entries and benchmarks. Identify how the demonstrations or evaluation views were collected.
+- Use the [3D motion generation subsection](README.md#3d-motion-generation-benchmark) for extensions whose primary output is a 3D motion sequence. Name the generated output.
+- In each supplementary table, sort newest first and include the scale and official links of any accompanying dataset in its benchmark row.
 
 ## Pull Requests
 
-Before opening a PR, check:
+Before opening a PR, check the following.
 
 1. The rendered Markdown still looks correct on GitHub.
 2. Every new dataset has one primary topic and any needed cross-links.
