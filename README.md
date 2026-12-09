@@ -17,8 +17,6 @@
 
 ## Overview
 
-Latest research update: **2026-12-07**. Full paper-link review: **2026-10-07**; selected release statuses rechecked: **2026-12-07**. The latest additions cover November 22–December 7, 2026. `N/A` indicates that an additional resource link is unavailable; a paper entry alone does not imply downloadable data.
-
 <p align="center">
   <img src="overview.png" alt="Overview of egocentric video datasets" width="100%">
 </p>
