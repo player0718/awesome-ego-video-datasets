@@ -960,6 +960,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | MT-HOI | 2026 | ~100 h / 1,800 episodes / 454 tasks | Multimodal contact and manipulation-failure analysis | [Paper](https://arxiv.org/abs/2612.07365) | [Site](https://gdwang08.github.io/mt-hoi/) |
 | DexHLM | 2026 | Multimodal whole-body loco-manipulation | Tactile-grounded human–object interaction | [Paper](https://arxiv.org/abs/2611.35954) | N/A |
 | Rizlytics Lab Vial Filling & Capping Sample | 2026 | 2 episodes / 7 min 47 s | Lab manipulation: vial filling and capping | N/A | [HF](https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample) |
+| TrueTrace Factory Stereo Egocentric | 2026 | 581 episodes / 10.06 h, 11 factory tasks | Stereo 3D hands, factory hand-work | N/A | [HF](https://huggingface.co/datasets/truetracedata/factory-stereo-egocentric) · [Site](https://truetracedata.com/datasets/factory-stereo-egocentric/) |
 | EgoContact | 2026 | 22.5K verified interaction events | Intent-conditioned future contact prediction | [Paper](https://arxiv.org/abs/2610.39167) | [Site](https://egocontact.github.io/) |
 | EgoAIM / Gaze2HOI | 2026 | 4 interaction phases / 11 public demo examples | Gaze-conditioned intention and interaction forecasting | [Paper](https://arxiv.org/abs/2610.27877) | [Site](https://gaze2hoi.github.io/) · [Code](https://github.com/gaze2hoi/Gaze2HOI) · [HF](https://huggingface.co/datasets/gaze2hoi/EgoAIM-Demo) |
 | HumanTouch / SparkArena | 2026 | 1,000 h tactile human manipulation (paper) | Visual–tactile pretraining and dexterous control | [Paper](https://arxiv.org/abs/2610.22342) | [Site](https://xsparkai.com/Spark-0) · [Code](https://github.com/XsparkAI/Spark-0) |
@@ -1036,6 +1037,9 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - **Rizlytics Lab Vial Filling & Capping Sample** (2026) — Egocentric lab manipulation (vial filling and capping) in 4K at 59.94 fps with synchronized IMU, hand landmarks (image x, y plus relative depth) and head pose, in LeRobot v3.0 format. Gated sample under an evaluation-only license.
   [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample)
+
+- **TrueTrace Factory Stereo Egocentric** (2026) — Head-mounted stereo (fisheye pair, 1920×1080) egocentric recordings of real factory hand-work across 11 tasks at 9 anonymized sites, with synchronized IMU, per-episode calibration and stereo-triangulated 21-keypoint 3D hands (model output). 581 episodes, 10.06 hours, in LeRobot v3.0 plus a full-resolution raw format. Gated with automatic approval, CC BY-NC 4.0.
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://truetracedata.com/datasets/factory-stereo-egocentric/) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/truetracedata/factory-stereo-egocentric)
 
 - **EgoContact** (2026) — Pre-contact egocentric observations paired with semantic intent and pixel-precise contact locations evaluate manipulation priors and affordance transfer across in-the-wild scenes. The project marks code and data as coming soon.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.39167-b31b1b.svg)](https://arxiv.org/abs/2610.39167) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egocontact.github.io/)
