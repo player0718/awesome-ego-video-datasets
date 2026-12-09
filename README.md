@@ -17,7 +17,7 @@
 
 ## Overview
 
-Latest research update: **2026-11-22**. Full paper-link review: **2026-10-07**; selected release statuses rechecked: **2026-11-22**. The latest additions cover October 25–November 22, 2026. `N/A` indicates that an additional resource link is unavailable; a paper entry alone does not imply downloadable data.
+Latest research update: **2026-12-07**. Full paper-link review: **2026-10-07**; selected release statuses rechecked: **2026-12-07**. The latest additions cover November 22–December 7, 2026. `N/A` indicates that an additional resource link is unavailable; a paper entry alone does not imply downloadable data.
 
 <p align="center">
   <img src="overview.png" alt="Overview of egocentric video datasets" width="100%">
@@ -96,6 +96,9 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | Name | Year | Scale | Key tasks | Paper | Link |
 |------|------|-------|-----------|-------|------|
 | ⭐ Ropedia Xperience-10M | 2026 | Large multi-stream experiences | Multimodal ego learning | N/A | [Hugging Face](https://huggingface.co/datasets/ropedia-ai/xperience-10m) |
+| CounterStrike-25K / CounterStrike-10K | 2026 | ~25K player-view h paper / 9,823.97 h 10K package | Synchronized multi-agent gameplay | [Paper](https://arxiv.org/abs/2612.01376) | [Site](https://anirudhhramesh.github.io/counterstrike/) · [Code](https://github.com/AnirudhhRamesh/CounterStrike-Dataset) · [HF](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) |
+| ZEGO | 2026 | 5.12M clips / 39,400.16 h indexed footage | Web manipulation video curation | [Paper](https://arxiv.org/abs/2611.37282) | [HF](https://huggingface.co/datasets/zatt-ai/ZEGO) |
+| HandiVid | 2026 | 200K annotated ego interaction clips (paper) | Hand-controlled interactive video generation | [Paper](https://arxiv.org/abs/2611.29693) | [Code](https://github.com/LynnReal-AI/LynnReal) · [HF](https://huggingface.co/datasets/shaohao011/handivid) |
 | HumanCOIN | 2026 | 12,500 h target / 463.82 h catalogued on Nov 21 | Intent-aware multimodal manipulation pretraining | [Paper](https://arxiv.org/abs/2611.26434) | [Site](https://flagopen.github.io/HumanCOIN/) · [Code](https://github.com/FlagOpen/HumanCOIN) · [Data](https://flagopen.github.io/HumanCOIN-DataManager) |
 | HubEgo-100K | 2026 | v1.0: 10,124 h / 72,754 episodes | Skilled-work ego pretraining | [Paper](https://arxiv.org/abs/2611.21938) | [HF](https://huggingface.co/datasets/HubLabs/HubEgo-100K) |
 | Human-1M-100K | 2026 | 100K h public subset / 1M h collection | Human-experience pretraining for physical AI | N/A | [HF](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K) |
@@ -133,6 +136,15 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - [⭐️] **Ropedia Xperience-10M** (2026) — 10M multimodal experiences with 6 RGB streams, stereo depth, pose/SLAM, hand-body mocap, audio, and IMU for large-scale ego pretraining.
   [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://ropedia.com/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/Ropedia/HOMIE-toolkit) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/ropedia-ai/xperience-10m)
+
+- **CounterStrike-25K / CounterStrike-10K** (2026) — Professional CS2 replay-based first-person streams with audio, controls, game state, events, and visual annotations. The public 10K package covers Dust II; smaller 0.1K/1K releases cover eight maps. Upload of the full 25K package awaits storage capacity, with source URLs and rendering tools supplied. Player-view hours count simultaneous views separately.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.01376-b31b1b.svg)](https://arxiv.org/abs/2612.01376) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://anirudhhramesh.github.io/counterstrike/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/AnirudhhRamesh/CounterStrike-Dataset) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset)
+
+- **ZEGO** (2026) — Curated high-resolution egocentric manipulation clips from 686,914 source videos, with structured action/object/tool annotations. ZEGO-Clean indexes 2.58M clips / 21,018.85 h without overlays. The gated release distributes source IDs, cut boundaries, and annotations; users obtain and reconstruct the original platform footage separately.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.37282-b31b1b.svg)](https://arxiv.org/abs/2611.37282) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/zatt-ai/ZEGO)
+
+- **HandiVid** (2026) — Curated public, web, and synthetic interaction clips with hand-motion, camera, and language supervision. The linked v1 release supplies H3-encoded video/hand-motion latents and conditioning features; additional Wan encodings are planned. The encoded package has a distinct scope from raw source video.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.29693-b31b1b.svg)](https://arxiv.org/abs/2611.29693) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/LynnReal-AI/LynnReal) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/shaohao011/handivid)
 
 - **HumanCOIN** (2026) — Three tiers pair egocentric manipulation with visual attention, bilateral sEMG, and EEG; gaze is inferred in the broad capture tiers and measured in the controlled setting. The paper reports 12,500 h, while the public catalogue snapshot lists 9,459 episodes / 463.82 h. Independent sensor clocks and calibration are provided through the reader and data manager.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.26434-b31b1b.svg)](https://arxiv.org/abs/2611.26434) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://flagopen.github.io/HumanCOIN/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/FlagOpen/HumanCOIN) [Data](https://flagopen.github.io/HumanCOIN-DataManager)
@@ -236,6 +248,10 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 | Benchmark | Capability | Primary data | Official link | Notes |
 |-----------|------------|--------------|---------------|-------|
+| WBench-Long (2026) | Minute-to-hour control and spatial memory | 840 first-person sessions / 120 environments | [Paper](https://arxiv.org/abs/2612.05396) · [Site](https://meituan-longcat.github.io/WBench/long/) · [Code](https://github.com/meituan-longcat/WBench) · [HF](https://huggingface.co/datasets/meituan-longcat/WBench-Long) | Benchmark data and evaluation toolkit released |
+| Manner-conditioned generation (2026) | Preserving demonstrated action manner | HD-EPIC: 610 discovered manners / 50 actions; 10-action evaluation | [Paper](https://arxiv.org/abs/2612.05906) · [Site](https://prajwalgatti.github.io/manners/) | Three contrasting manners per evaluation action; code/data planned for Jan 2027 |
+| CounterStrike-25K / CounterStrike-10K (2026) | Synchronized multi-agent gameplay | CounterStrike-25K / CounterStrike-10K | [Paper](https://arxiv.org/abs/2612.01376) · [Site](https://anirudhhramesh.github.io/counterstrike/) · [Code](https://github.com/AnirudhhRamesh/CounterStrike-Dataset) · [HF](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) | Staged gameplay release; full 25K upload pending |
+| HandiVid (2026) | Hand-controlled interactive video generation | HandiVid | [Paper](https://arxiv.org/abs/2611.29693) · [Code](https://github.com/LynnReal-AI/LynnReal) · [HF](https://huggingface.co/datasets/shaohao011/handivid) | Generation dataset; H3-encoded v1 available |
 | HandWorldBench (2026) | Hand-centric video/world-model generation | 500 evaluation clips from a 20,500-clip corpus | [Paper](https://arxiv.org/abs/2611.24731) · [Site](https://embodiedcity.github.io/HandWorldBench/) · [HF](https://huggingface.co/datasets/EmbodiedCity/HandWorldBench) | Human, simulated, and real robot hands; generation evaluation |
 | WanderBench (2026) | Video-conditioned exploration and revisit consistency | 745 real and AI-generated source videos | [Paper](https://arxiv.org/abs/2611.12557) | Mixed-view generation benchmark; 6 dimensions / 24 sub-metrics |
 | WorldProbe (2026) | Adaptive long-horizon spatial exploration | 164 cases / 4 probing families | [Paper](https://arxiv.org/abs/2610.39721) | Camera actions adapted online; rollouts up to 180 s |
@@ -265,6 +281,8 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 |------|------|-------|-----------|-------|------|
 | ⭐ EgoLife | 2025 | ~266–300 h daily life | Long-form assistants, memory | [Paper](https://arxiv.org/abs/2503.03803) | [Site](https://egolife-ai.github.io/) |
 | ⭐ EgoSchema | 2023 | 250+ h / 5K QA | Long-form video QA | [Paper](https://arxiv.org/abs/2308.09126) | [Site](https://egoschema.github.io/) |
+| RePin | 2026 | 5,669 questions / 20,653 question-reference combinations | Interaction-grounded object memory | [Paper](https://arxiv.org/abs/2612.01173) | [Site](https://vjwq.github.io/RePin) |
+| WM-Bench | 2026 | 101 recordings / 11.55 h / 54 memory policies | Working-memory retention and retrieval | [Paper](https://arxiv.org/abs/2611.38397) | N/A |
 | EgoWitness | 2026 | 8,453 QA / ~324 h source video | Instance-level spatial memory | [Paper](https://arxiv.org/abs/2611.25849) | [Site](https://egowitness.github.io/) · [Repository](https://github.com/egowitness/EgoWitness) |
 | ReSpaceBench / RS-30K | 2026 | 3,244 questions / 590 synthetic and real-home scenes | Persistent spatial memory across revisits | [Paper](https://arxiv.org/abs/2611.21485) | N/A |
 | VideoMemBench | 2026 | 326 videos / 2,476 dialogue turns | In-context memory in video conversations | [Paper](https://arxiv.org/abs/2610.40131) | [Site](https://videomembench.github.io/) · [Code](https://github.com/Oliiveralien/VideoMemBench) · [HF](https://huggingface.co/datasets/VideoMemBench/data) |
@@ -286,7 +304,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | EgoExoMem | 2026 | 2.6K MCQs / 390 videos | Cross-view memory reasoning | [Paper](https://arxiv.org/abs/2605.18734) | [GitHub](https://github.com/RuipingL/EgoExoMem) |
 | EgoIntrospect | 2026 | 180 h / 60 subjects | Internal-state reasoning, memory | [Paper](https://arxiv.org/abs/2605.17262) | [Site](https://ego-introspect.github.io/) |
 | MA-EgoQA | 2026 | 1,741 QA / 6 agents / 7 days | Multi-agent egocentric QA | [Paper](https://arxiv.org/abs/2603.09827) | [Site](https://ma-egoqa.github.io/) · [HF](https://huggingface.co/datasets/KangsanKim71/MA-EgoQA) |
-| EgoStream | 2026 | 2,250 Q / 8,528 evals, streams up to 45.3 h | Streaming episodic memory | [Paper](https://arxiv.org/abs/2605.31557) | [Site](https://saroo25.github.io/Egostream/) |
+| EgoStream | 2026 | 2,245 Q / 8,490 evals, streams up to 45.3 h | Streaming episodic memory | [Paper](https://arxiv.org/abs/2605.31557) | [Site](https://coai-iplab.github.io/EgoStream/) · [Code](https://github.com/coai-iplab/EgoStream) · [HF](https://huggingface.co/datasets/coai-iplab/EgoStream) |
 | VidChapters-7M | 2023 | 817K videos / 7M chapters | Chaptering (not ego-only) | [Paper](https://arxiv.org/abs/2309.13952) | [Site](https://antoyang.github.io/vidchapters.html) |
 | Multi-Ego | 2022 | ~12 h / 41 seq. | Multi-wearer, summarization | [Paper](https://openaccess.thecvf.com/content/WACV2022/html/Elfeki_Multi-Stream_Dynamic_Video_Summarization_WACV_2022_paper.html) | [GitHub](https://github.com/M-Elfeki/Multi-DPP) |
 | DoMSEV | 2018 | 80 h, 48 seq. | Semantic fast-forward, first-person video | [Paper](https://openaccess.thecvf.com/content_cvpr_2018/html/Silva_A_Weighted_Sparse_CVPR_2018_paper.html) | [Site](https://www.verlab.dcc.ufmg.br/semantic-hyperlapse/cvpr2018-dataset/) |
@@ -300,6 +318,12 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - [⭐️] **EgoSchema** (2023) — 250+ h of long-form Ego4D video with 5K QA pairs designed to probe memory and causal understanding over extended clips.
   [![arXiv](https://img.shields.io/badge/arXiv-2308.09126-b31b1b.svg)](https://arxiv.org/abs/2308.09126) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egoschema.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/egoschema/EgoSchema)
+
+- **RePin** (2026) — HD-EPIC-derived questions link a past use event to an object instance, its latest resting place, and that place’s direction from the current view. Matched questions diagnose updates after object moves. The project announces release of questions, reference images, and evaluation code.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.01173-b31b1b.svg)](https://arxiv.org/abs/2612.01173) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://vjwq.github.io/RePin)
+
+- **WM-Bench** (2026) — Fixed VLM object-name streams isolate reporting, admission, retention, retrieval, and reader use under bounded memory capacity. Future-action labels are reserved for scoring and offline references. Cached streams, replay code, and evaluation materials are planned upon acceptance.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.38397-b31b1b.svg)](https://arxiv.org/abs/2611.38397)
 
 - **EgoWitness** (2026) — Week-long EgoLife and shorter Ego4D-derived recordings support seven object/room identity, history, witness, and visit-reasoning abilities. Reviewed masks and room timelines ground persistent instances across people and days. The project currently marks code, dataset, and annotations as coming soon.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.25849-b31b1b.svg)](https://arxiv.org/abs/2611.25849) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egowitness.github.io/) [Repository](https://github.com/egowitness/EgoWitness)
@@ -331,7 +355,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - **NextMe-800 / NextAct** (2026) — Months-long first-person record with 1 Hz images, gaze, audio, and five levels of activity captions. NextAct combines NextMe-800 with multi-person EgoLife at 1,500 evaluation points for open-vocabulary future action-sequence prediction. Dataset access requires accepting the Hugging Face access conditions.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.01461-b31b1b.svg)](https://arxiv.org/abs/2610.01461) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://kkkkawayi.github.io/nextme-800/) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/mmm8383/NextMe-800)
 
-- **APM-Bench** (2026) — Related activity sessions form interrupted life trajectories for retrospective questions and proactive responses, evaluating the utility–latency–storage trade-off. Project and repository pages are available; the official release checklist still marks the dataset and code as pending as of November 22, 2026.
+- **APM-Bench** (2026) — Related activity sessions form interrupted life trajectories for retrospective questions and proactive responses, evaluating the utility–latency–storage trade-off. Project and repository pages are available; the official release checklist still marks the dataset and code as pending as of December 7, 2026.
   [![arXiv](https://img.shields.io/badge/arXiv-2609.37559-b31b1b.svg)](https://arxiv.org/abs/2609.37559) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://jianguo-huang11.github.io/APM-Bench/) [Repository](https://github.com/Jianguo-Huang11/APM-Bench)
 
 - **CapMem** (2026) — Human-annotated egocentric video benchmark spanning 16 scenarios, comparing direct video QA with reusable caption memory and caption-guided retrieval over long recordings.
@@ -364,8 +388,8 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - **MA-EgoQA** (2026) — 1,741 QA pairs over six temporally aligned EgoLife egocentric streams spanning seven days, targeting multi-agent social interaction, task coordination, theory-of-mind, temporal reasoning, and environmental interaction.
   [![arXiv](https://img.shields.io/badge/arXiv-2603.09827-b31b1b.svg)](https://arxiv.org/abs/2603.09827) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://ma-egoqa.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/KangsanKim07/MA-EgoQA) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/KangsanKim71/MA-EgoQA)
 
-- **EgoStream** (2026) — 2,250 curated questions expanded to 8,528 recall-conditioned evaluations via Answer Validity Windows over egocentric streams up to 45.3 h (curated from Ego4D, EgoLife, EgoTempo, Multi-Hop EgoQA, and HD-EPIC), spanning seven cognitive memory dimensions for diagnosing streaming episodic memory in video-language models.
-  [![arXiv](https://img.shields.io/badge/arXiv-2605.31557-b31b1b.svg)](https://arxiv.org/abs/2605.31557) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://saroo25.github.io/Egostream/)
+- **EgoStream** (2026) — 2,245 released questions expanded to 8,490 recall-conditioned evaluations via Answer Validity Windows over egocentric streams up to 45.3 h (curated from Ego4D, EgoLife, EgoTempo, Multi-Hop EgoQA, and HD-EPIC), spanning seven cognitive memory dimensions for diagnosing streaming episodic memory in video-language models.
+  [![arXiv](https://img.shields.io/badge/arXiv-2605.31557-b31b1b.svg)](https://arxiv.org/abs/2605.31557) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://coai-iplab.github.io/EgoStream/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/coai-iplab/EgoStream) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/coai-iplab/EgoStream)
 
 - **VidChapters-7M** (2023) — 817K videos / 7M chapters; Chaptering (not ego-only).
   [![arXiv](https://img.shields.io/badge/arXiv-2309.13952-b31b1b.svg)](https://arxiv.org/abs/2309.13952) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://antoyang.github.io/vidchapters.html) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/antoyang/VidChapters)
@@ -392,6 +416,8 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 | Benchmark | Capability | Primary data | Official link | Notes |
 |-----------|------------|--------------|---------------|-------|
+| RePin (2026) | Interaction-grounded object memory | RePin | [Paper](https://arxiv.org/abs/2612.01173) · [Site](https://vjwq.github.io/RePin) | HD-EPIC-derived; full artifacts announced |
+| WM-Bench (2026) | Working-memory retention and retrieval | WM-Bench | [Paper](https://arxiv.org/abs/2611.38397) | Diagnostic object-memory protocol; release pending acceptance |
 | EgoWitness (2026) | Instance-level spatial memory | EgoWitness | [Paper](https://arxiv.org/abs/2611.25849) · [Site](https://egowitness.github.io/) · [Repository](https://github.com/egowitness/EgoWitness) | Code/data/annotations pending |
 | ReSpaceBench / RS-30K (2026) | Persistent spatial memory across revisits | ReSpaceBench / RS-30K | [Paper](https://arxiv.org/abs/2611.21485) | Mixed synthetic/real walkthroughs; paper entry |
 | MemInStream (2026) | Evidence-controlled streaming memory | 3,799 questions / 17 tasks | [Paper](https://arxiv.org/abs/2611.15640) · [Site](https://hkust-longgroup.github.io/MemInStream/) · [Code](https://github.com/HKUST-LongGroup/MemInStream) · [HF](https://huggingface.co/datasets/zizi32/MemInStream) | Mixed videos; tests evidence solvability and memory necessity |
@@ -403,7 +429,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | Ego-SpaCR / SpaC-MEM (2026) | Spatially grounded conversational memory | Ego-SpaCR / SpaC-MEM | [Official](https://arxiv.org/abs/2610.05526) · [Code](https://github.com/joeliang0520/SAPCR-MEM) | Annotation ZIP and code released; obtain ScanNet separately |
 | EMBER-Bench (2026) | Cross-event causal memory | EMBER-Bench | [Official](https://zhaoalexgoat.github.io/EMBER-Bench/) · [HF](https://huggingface.co/datasets/Alexzhao0605gt/EMBER-Bench) | Public 699-example test split and evaluation code available |
 | NextMe-800 / NextAct (2026) | Personalized long-horizon action anticipation | NextMe-800 / NextAct | [Official](https://kkkkawayi.github.io/nextme-800/) | Dataset+benchmark |
-| APM-Bench (2026) | Cross-session persistent streaming memory | APM-Bench | [Official](https://arxiv.org/abs/2609.37559) · [Site](https://jianguo-huang11.github.io/APM-Bench/) · [Repository](https://github.com/Jianguo-Huang11/APM-Bench) | Project/repository available; code and data still pending (Nov 22 check) |
+| APM-Bench (2026) | Cross-session persistent streaming memory | APM-Bench | [Official](https://arxiv.org/abs/2609.37559) · [Site](https://jianguo-huang11.github.io/APM-Bench/) · [Repository](https://github.com/Jianguo-Huang11/APM-Bench) | Project/repository available; code and data still pending (Dec 7 check) |
 | CapMem (2026) | Caption-based episodic memory and retrieve-and-verify QA | CapMem | [Paper](https://arxiv.org/abs/2609.17688) | 1,000 MCQs / 16 scenarios |
 | TempCloze (2026) | Visual temporal cloze reasoning | TempCloze | [Official](https://arxiv.org/abs/2609.01515) · [Code](https://github.com/CedricPei/Temporal-Cloze) · [HF](https://huggingface.co/datasets/CedPei/TempCloze) | Dataset+benchmark |
 | EgoMonth | Month-level schema, episodic, spatial, and cross-day memory reasoning | EgoMonth | [HF](https://huggingface.co/datasets/anonymous-egomonth/egomonth-dataset) | Dataset+benchmark |
@@ -415,7 +441,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | EgoIntrospect | User internal-state reasoning over multimodal egocentric streams | EgoIntrospect | [Site](https://ego-introspect.github.io/) | Dataset+benchmark |
 | MA-EgoQA | Multi-agent egocentric video QA over week-long streams | EgoLife | [Site](https://ma-egoqa.github.io/) · [HF](https://huggingface.co/datasets/KangsanKim71/MA-EgoQA) | Standalone |
 | EgoSchema | Long-form video-language understanding | Ego4D | [Site](https://egoschema.github.io/) | Standalone |
-| EgoStream | Streaming episodic memory diagnosis | Ego4D / EgoLife / EgoTempo / Multi-Hop EgoQA / HD-EPIC | [Site](https://saroo25.github.io/Egostream/) | Standalone |
+| EgoStream | Streaming episodic memory diagnosis | Ego4D / EgoLife / EgoTempo / Multi-Hop EgoQA / HD-EPIC | [Site](https://coai-iplab.github.io/EgoStream/) · [Code](https://github.com/coai-iplab/EgoStream) · [HF](https://huggingface.co/datasets/coai-iplab/EgoStream) | Standalone |
 
 ## 💬 VLMs, Instructions & QA
 
@@ -427,6 +453,11 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 |------|------|-------|-----------|-------|------|
 | ⭐ HD-EPIC | 2025 | ~41 h / dense labels | Fine-grained kitchen, VQA | [Paper](https://arxiv.org/abs/2502.04144) | [Site](https://hd-epic.github.io/) |
 | ⭐ EgoClip | 2022 | 3.8M clip–text pairs | Video-language pretraining | [Paper](https://arxiv.org/abs/2206.01670) | [GitHub](https://github.com/showlab/EgoVLP) |
+| EgoSOS | 2026 | 380 clips / 2,249 human-verified questions | Off-screen sound understanding and proactive alerts | [Paper](https://arxiv.org/abs/2612.01461) | [Site](https://cyongong.github.io/egosos/) |
+| GROW | 2026 | ~10 h / 8 crops / 17 operations | Orchard decision reasoning | [Paper](https://arxiv.org/abs/2612.00853) | [Site](https://dahlian00.github.io/GROWPage/) · [Repository](https://github.com/dahlian00/GROW) |
+| EgoSPARK | 2026 | 29.8K QA pairs / 13 ego datasets | Grounded causal video reasoning | [Paper](https://arxiv.org/abs/2611.40737) | N/A |
+| EgoUseBench | 2026 | 74+ h source video / 693 tasks | Computer use under evolving first-person context | [Paper](https://arxiv.org/abs/2611.34466) | N/A |
+| AIRIS | 2026 | 357 clips / 8,000 questions / 36 capabilities | Causal streaming social intelligence | [Paper](https://arxiv.org/abs/2611.34347) | [Site](https://airis-bench.github.io/) · [Code](https://github.com/AIRIS-bench/AIRIS) |
 | BiScopeCap-100K | 2026 | ~100K video-level captions | Hand-role-aware sub-action understanding | [Paper](https://arxiv.org/abs/2611.16056) | [Site](https://andrewjohngilbert.github.io/BiScopeNet/) · [Repository](https://github.com/SadeghRahmaniB/biscopenet) |
 | Omni-Life | 2026 | 400 videos / 555 intervention events | Real-time omnimodal assistance | [Paper](https://arxiv.org/abs/2611.02835) | [Code](https://github.com/todayai-labs/omni-life) |
 | SocialCoAct-Bench | 2026 | 423 human-verified MCQs / 3 subtasks | Egocentric social co-action | [Paper](https://arxiv.org/abs/2610.24559) | N/A |
@@ -476,6 +507,21 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - [⭐️] **EgoClip** (2022) — 3.8M clip–text pairs; Video-language pretraining.
   [![arXiv](https://img.shields.io/badge/arXiv-2206.01670-b31b1b.svg)](https://arxiv.org/abs/2206.01670) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/showlab/EgoVLP)
 
+- **EgoSOS** (2026) — Ego4D and EPIC-KITCHENS clips support paired perception and intervention questions about the same sound sources. Tests source identity, state change, visibility, and when to alert the wearer. The project marks the benchmark as coming soon.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.01461-b31b1b.svg)](https://arxiv.org/abs/2612.01461) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://cyongong.github.io/egosos/)
+
+- **GROW** (2026) — Egocentric fieldwork with complementary external views and expert explanations across 30 crop-operation combinations. Reasoning, visual-evidence, and agricultural-knowledge questions diagnose distinct components of cultivation decisions. Official code and dataset release are pending.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.00853-b31b1b.svg)](https://arxiv.org/abs/2612.00853) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://dahlian00.github.io/GROWPage/) [Repository](https://github.com/dahlian00/GROW)
+
+- **EgoSPARK** (2026) — Questions pair answers with key-event intervals, interaction-participant boxes and functional roles, associations, and typed event dependencies. Provides 25.9K training and 3.9K evaluation questions, including 1.6K with human-verified evidence. A separate public download was not verified.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.40737-b31b1b.svg)](https://arxiv.org/abs/2611.40737)
+
+- **EgoUseBench** (2026) — Compares instruction-only computer use with offline and online ego-context interaction. Tasks separately track changing observations, user requirements, and website state, including requirement revisions, fresh evidence, and agent-requested clarification.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.34466-b31b1b.svg)](https://arxiv.org/abs/2611.34466)
+
+- **AIRIS** (2026) — Time-anchored attention, intention, reaction, and interaction questions across 11 contexts, scored for calibrated waiting and complete reactions. Public annotations, scorer, source references, and local media-reconstruction tools are available; source video/audio are obtained separately.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.34347-b31b1b.svg)](https://arxiv.org/abs/2611.34347) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://airis-bench.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/AIRIS-bench/AIRIS)
+
 - **BiScopeCap-100K** (2026) — Derived egocentric captions jointly describe high-level actions, left/right-hand roles, manipulated objects, and spatial grounding metadata. Introduced with BiScopeNet for sub-action recognition; the project announces dataset, derived annotations, and curation scripts upon acceptance.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.16056-b31b1b.svg)](https://arxiv.org/abs/2611.16056) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://andrewjohngilbert.github.io/BiScopeNet/) [Repository](https://github.com/SadeghRahmaniB/biscopenet)
 
@@ -494,7 +540,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - **STOU** (2026) — Egocentric audiovisual/text queries separate harm to the wearer, nearby people, and wider society, scoring risk understanding independently of refusal. The gated release contains 1,952 instances over 713 source clips with queries, labels, and synthesized speech; obtain source video separately.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.17728-b31b1b.svg)](https://arxiv.org/abs/2610.17728) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://onedayoneyeah.github.io/safety-for-whom/) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/Chloeing/STOU)
 
-- **EgoVoice** (2026) — HoloAssist-derived video/audio sessions with cleaned and resynthesized speech, time-aligned intervention labels, and spoken guidance targets. Training covers 91.7 h and the held-out benchmark 12.9 h; evaluates when to speak and what to say. Code, models, and data are planned for November 2026.
+- **EgoVoice** (2026) — HoloAssist-derived video/audio sessions with cleaned and resynthesized speech, time-aligned intervention labels, and spoken guidance targets. Training covers 91.7 h and the held-out benchmark 12.9 h; evaluates when to speak and what to say. The project still advertises a November 2026 code/model/data release; downloadable artifacts were not verified on December 7.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.12248-b31b1b.svg)](https://arxiv.org/abs/2610.12248) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egocentricvoice.github.io/)
 
 - **EgoExo-Next** (2026) — Human-curated questions derived from ego and ego–exo video sources, with released observation frames, image options, and answer annotations. Four subtasks cover ego/exo next-state prediction, bidirectional view matching, and composed ego-to-exo future-state reasoning.
@@ -606,6 +652,13 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 | Benchmark | Capability | Primary data | Official link | Notes |
 |-----------|------------|--------------|---------------|-------|
+| EgoSOS (2026) | Off-screen sound understanding and proactive alerts | EgoSOS | [Paper](https://arxiv.org/abs/2612.01461) · [Site](https://cyongong.github.io/egosos/) | Audio-video streaming benchmark; data pending |
+| GROW (2026) | Orchard decision reasoning | GROW | [Paper](https://arxiv.org/abs/2612.00853) · [Site](https://dahlian00.github.io/GROWPage/) · [Repository](https://github.com/dahlian00/GROW) | Agricultural ego/exo recordings; data/code pending |
+| EgoSPARK (2026) | Grounded causal video reasoning | EgoSPARK | [Paper](https://arxiv.org/abs/2611.40737) | Derived annotations and causal-evidence benchmark |
+| EgoUseBench (2026) | Computer use under evolving first-person context | EgoUseBench | [Paper](https://arxiv.org/abs/2611.34466) | Physical-context-grounded computer-use benchmark; paper entry |
+| AIRIS (2026) | Causal streaming social intelligence | AIRIS | [Paper](https://arxiv.org/abs/2611.34347) · [Site](https://airis-bench.github.io/) · [Code](https://github.com/AIRIS-bench/AIRIS) | Annotations/evaluation released; source media separate |
+| GlassGround (2026) | GUI grounding from wearable camera observations | 3,250 paired tasks / 4 devices / 4 viewing conditions | [Paper](https://arxiv.org/abs/2611.33760) · [Code](https://github.com/yunnw/GlassGround) · [HF](https://huggingface.co/datasets/yunnwa/GlassGround) | Image-only wearable/screenshot benchmark; data and scorer released |
+| PA-EgoQA / PAVE (2026) | Preference-aligned blind/low-vision assistance | Rewritten reference answers over EgoBlind videos and authentic queries | [Paper](https://arxiv.org/abs/2611.32996) | Code and dataset announced upon acceptance |
 | Ego-ExBind (2026) | Pretraining exposure versus verb–noun binding | EgoClip exposure ledger + EPIC-KITCHENS-100 MIR | [Paper](https://arxiv.org/abs/2611.26120) | Diagnostic splits and noun/verb-swap controls |
 | PhysCapBench (2026) | Physically grounded caption accuracy and coverage | 1,500 human-verified video sequences | [Paper](https://arxiv.org/abs/2611.16424) · [Site](https://hfwang2001.github.io/physcapbench-site/) | Mixed third-person, egocentric manipulation, and handheld-gripper footage |
 | BiScopeCap-100K (2026) | Hand-role-aware sub-action understanding | BiScopeCap-100K | [Paper](https://arxiv.org/abs/2611.16056) · [Site](https://andrewjohngilbert.github.io/BiScopeNet/) · [Repository](https://github.com/SadeghRahmaniB/biscopenet) | Data and curation release announced upon acceptance |
@@ -617,7 +670,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | VISTA (2026) | Multimodal accessibility assistance | VISTA | [Paper](https://arxiv.org/abs/2610.22822) · [Site](https://harvard-ai-and-robotics-lab.github.io/VISTA/) · [Code](https://github.com/Harvard-AI-and-Robotics-Lab/VISTA) · [HF](https://huggingface.co/datasets/harvardairobotics/VISTA) | Dataset and inference resources available |
 | EgoOmniWorld (2026) | Unified ego–action–world understanding | EgoOmniWorld | [Paper](https://arxiv.org/abs/2610.18499) | Data/code/model release announced |
 | STOU (2026) | Safety understanding across harm targets | STOU | [Paper](https://arxiv.org/abs/2610.17728) · [Site](https://onedayoneyeah.github.io/safety-for-whom/) · [HF](https://huggingface.co/datasets/Chloeing/STOU) | Gated annotation/audio release; source video separate |
-| EgoVoice (2026) | Proactive spoken assistance | HoloAssist | [Paper](https://arxiv.org/abs/2610.12248) · [Site](https://egocentricvoice.github.io/) | HoloAssist-derived; release planned for Nov 2026 |
+| EgoVoice (2026) | Proactive spoken assistance | HoloAssist | [Paper](https://arxiv.org/abs/2610.12248) · [Site](https://egocentricvoice.github.io/) | HoloAssist-derived; release unverified as of Dec 7 |
 | EgoExo-Next (2026) | Visual next-state and cross-view reasoning | EgoExo-Next | [Official](https://huggingface.co/datasets/yutongli2024/EgoExo-Next) | Video-derived frame/visual-option benchmark |
 | CometData / CometBench (2026) | Embodiment-aligned physical VQA | Robot-action-aligned physical questions in CometVLA | [Official](https://arxiv.org/abs/2608.30289) | Mixed robot/egocentric setting; paper-described corpus and benchmark |
 | ClearText-Video (CTVid) (2026) | Scene-text VideoQA, restoration | ClearText-Video (CTVid) | [Official](https://arxiv.org/abs/2608.28784) · [Site](https://jinlong17.github.io/CTVid-Bench/) · [Code](https://github.com/jinlong17/CTVid-Bench) · [HF](https://huggingface.co/datasets/jinlong17/CTVid-Bench) | Dataset+benchmark |
@@ -666,6 +719,8 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 |------|------|-------|-----------|-------|------|
 | ⭐ Ego4D | 2022 | ~3,670 h | AR, VQA, forecasting, many | [Paper](https://arxiv.org/abs/2110.07058) | [Site](https://ego4d-data.org/) |
 | ⭐ EPIC-KITCHENS-100 | 2021 | 100 h / 90K segments | Action recognition, many | [Paper](https://link.springer.com/article/10.1007/s11263-021-01531-2) | [Site](https://epic-kitchens.github.io/) |
+| EgoPVA | 2026 | 220 recordings / 23.9 h | Precise visual-attention event understanding | [Paper](https://arxiv.org/abs/2612.04747) | N/A |
+| EgoCARBS | 2026 | 15 participants / 11.4 h / 4,019 action annotations | Kitchen action recognition, detection, anticipation | [Paper](https://arxiv.org/abs/2611.33565) | [Site](https://saif-mahmud.github.io/projects/ego-carbs) |
 | EgoActionBench (dense action captioning) | 2026 | 1,407 videos / 41,132 action annotations | Atomic action captioning and temporal localization | [Paper](https://arxiv.org/abs/2611.03646) | [Site](https://egoaction-bench.github.io/) · [Code](https://github.com/player0718/EgoActionBench) · [HF](https://huggingface.co/datasets/play0718/EgoActionBench) |
 | MotorSense | 2026 | 100 h paper corpus / 70.4 h public package | Video–EMG action representation learning | [Paper](https://arxiv.org/abs/2610.41127) | [Site](https://www.cs.umd.edu/~edessale/motorsense/) · [Code](https://github.com/edess442/MotorSense) · [HF](https://huggingface.co/datasets/edessa/motorsense) |
 | Egocentric Tennis (Tennis Vision) | 2026 | Ego + 5 allocentric views / 7 prediction tasks | Dynamic sports perception and anticipation | [Paper](https://arxiv.org/abs/2610.37619) | [Site](https://tennis-vision.csail.mit.edu/) |
@@ -719,6 +774,12 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - [⭐️] **EPIC-KITCHENS-100** (2021) — 100 h of unscripted kitchen activity with 90K segments; the canonical egocentric action-recognition and anticipation benchmark.
   [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://link.springer.com/article/10.1007/s11263-021-01531-2) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://epic-kitchens.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/epic-kitchens/epic-kitchens-100-annotations)
+
+- **EgoPVA** (2026) — Aria video, gaze, and IMU from scripted tasks and AEA recordings, with mobile EEG in the newly collected portion. Event boundaries and target boxes support attention-necessity classification, task-critical target localization, and EEG interval classification.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.04747-b31b1b.svg)](https://arxiv.org/abs/2612.04747)
+
+- **EgoCARBS** (2026) — Unscripted cooking pairs ego/exo video with active acoustics from camera glasses and a smartwatch, plus watch audio and IMU. Provides verb–noun action labels to study body-motion cues when hands leave the camera view. Data, collection tools, and models are forthcoming.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.33565-b31b1b.svg)](https://arxiv.org/abs/2611.33565) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://saif-mahmud.github.io/projects/ego-carbs)
 
 - **EgoActionBench (dense action captioning)** (2026) — Human-refined English annotations locate atomic actions on left-hand, right-hand, and bimanual timelines, with structured verb, object, tool, and motion references. The benchmark evaluates semantic fidelity, timing, and action precision/recall. Videos and JSONL annotations are hosted on Hugging Face; access follows the dataset-page conditions.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.03646-b31b1b.svg)](https://arxiv.org/abs/2611.03646) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egoaction-bench.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/player0718/EgoActionBench) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/play0718/EgoActionBench)
@@ -864,6 +925,8 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 | Benchmark | Capability | Primary data | Official link | Notes |
 |-----------|------------|--------------|---------------|-------|
+| EgoPVA (2026) | Precise visual-attention event understanding | EgoPVA | [Paper](https://arxiv.org/abs/2612.04747) | New capture + AEA annotations; download not verified |
+| EgoCARBS (2026) | Kitchen action recognition, detection, anticipation | EgoCARBS | [Paper](https://arxiv.org/abs/2611.33565) · [Site](https://saif-mahmud.github.io/projects/ego-carbs) | Multimodal kitchen benchmark; release pending |
 | EgoActionBench (dense action captioning) (2026) | Atomic action captioning and temporal localization | EgoActionBench (dense action captioning) | [Paper](https://arxiv.org/abs/2611.03646) · [Site](https://egoaction-bench.github.io/) · [Code](https://github.com/player0718/EgoActionBench) · [HF](https://huggingface.co/datasets/play0718/EgoActionBench) | Dense action captioning benchmark; distinct from EgoACT generation evaluation |
 | Egocentric Tennis (Tennis Vision) (2026) | Dynamic sports perception and anticipation | Egocentric Tennis (Tennis Vision) | [Paper](https://arxiv.org/abs/2610.37619) · [Site](https://tennis-vision.csail.mit.edu/) | Paired ego/exo sports recordings; paper-described dataset |
 | SOMA (2026) | Fine-grained body-motion understanding | SOMA | [Paper](https://arxiv.org/abs/2610.36384) · [Site](https://cnai.epfl.ch/soma) · [Repository](https://github.com/amathislab/soma) | Questions/training resource announced; source videos separate |
@@ -893,14 +956,16 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 |------|------|-------|-----------|-------|------|
 | ⭐ HOI4D | 2022 | 2.4M frames / 4K seq. | 4D HOI | [Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Liu_HOI4D_A_4D_Egocentric_Dataset_for_Category-Level_Human-Object_Interaction_CVPR_2022_paper.html) | [Site](https://hoi4d.github.io/) |
 | ⭐ EgoDex | 2025 | 829 h / 30K trajectories | Dexterous manipulation, pose | [Paper](https://arxiv.org/abs/2505.11709) | [GitHub](https://github.com/apple-aiml-research/ml-egodex) |
+| Akuma London Car Service (Stereo) | 2026 | 33.3 min sample (4 eps), larger set licensed | Manipulation, stereo ego + IMU | N/A | [HF](https://huggingface.co/datasets/akumalondon/egocentric-car-service-stereo-sample) |
+| MT-HOI | 2026 | ~100 h / 1,800 episodes / 454 tasks | Multimodal contact and manipulation-failure analysis | [Paper](https://arxiv.org/abs/2612.07365) | [Site](https://gdwang08.github.io/mt-hoi/) |
+| DexHLM | 2026 | Multimodal whole-body loco-manipulation | Tactile-grounded human–object interaction | [Paper](https://arxiv.org/abs/2611.35954) | N/A |
+| Rizlytics Lab Vial Filling & Capping Sample | 2026 | 2 episodes / 7 min 47 s | Lab manipulation: vial filling and capping | N/A | [HF](https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample) |
 | EgoContact | 2026 | 22.5K verified interaction events | Intent-conditioned future contact prediction | [Paper](https://arxiv.org/abs/2610.39167) | [Site](https://egocontact.github.io/) |
 | EgoAIM / Gaze2HOI | 2026 | 4 interaction phases / 11 public demo examples | Gaze-conditioned intention and interaction forecasting | [Paper](https://arxiv.org/abs/2610.27877) | [Site](https://gaze2hoi.github.io/) · [Code](https://github.com/gaze2hoi/Gaze2HOI) · [HF](https://huggingface.co/datasets/gaze2hoi/EgoAIM-Demo) |
 | HumanTouch / SparkArena | 2026 | 1,000 h tactile human manipulation (paper) | Visual–tactile pretraining and dexterous control | [Paper](https://arxiv.org/abs/2610.22342) | [Site](https://xsparkai.com/Spark-0) · [Code](https://github.com/XsparkAI/Spark-0) |
 | TouchScale | 2026 | 500 h corpus / 100 h currently released | Visual–tactile learning, contact-rich manipulation | [Paper](https://arxiv.org/abs/2610.10288) | [Site](https://touch-scale.github.io/) · [Code](https://github.com/phai-lab/touchscale) · [HF](https://huggingface.co/datasets/2077AIDataFoundation/TouchScale) |
 | Ego-Exo4D-HM | 2026 | 4D human meshes over Ego-Exo4D captures | Dense human motion reconstruction | [Paper](https://arxiv.org/abs/2609.30187) | [Site](https://abhiram824.github.io/egoexo4d_human_meshes/) |
 | EXYLOS VR Capture 20h Sample | 2026 | 195 episodes / 21.14 h | Multimodal motion and manipulation | N/A | [HF](https://huggingface.co/datasets/ExylosAi/egocentric-vr-capture-20h-multimodal-sample) |
-| Humyn Labs APAC Egocentric Stereo (Labeled) | 2026 | 12 clips / ~12 min | Stereo-depth HOI, action labels | N/A | [HF](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled) |
-| Humyn Labs Egocentric 3-Camera Array | 2026 | 3 tasks / ~61 min / 3 synced views | Bimanual manipulation, video + IMU fusion | N/A | [HF](https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array) |
 | EgoSteer / EgoSmith Data | 2026 | 1.54M human episodes / 192 h robot data | Bimanual human-to-robot learning | [Paper](https://arxiv.org/abs/2607.09701) | [Site](https://egosteer.github.io/) |
 | EgoWild | 2026 | 538.9 h / 179,049 episodes | Dexterous human-to-robot transfer | [Paper](https://arxiv.org/abs/2609.23755) | N/A |
 | TwinTouch-20H | 2026 | 20 h paired visual data | Dense hand contact-force prediction | [Paper](https://arxiv.org/abs/2609.20414) | N/A |
@@ -911,8 +976,10 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 | MINT / EgoPipeline annotations | 2026 | 1,021.5 h / 560,649 episodes | Camera and hand trajectory supervision | [Paper](https://arxiv.org/abs/2609.04958) | [HF](https://huggingface.co/datasets/ZZJAsher/wuji_ego_mint) |
 | Humanola Egocentric Hand-Pose | 2026 | 38 episodes / 335,936 frames / ~3.2 h | Hand pose and manipulation | N/A | [HF](https://huggingface.co/datasets/humanola-inc/egocentric_labeled) |
 | EgoPHI force data | 2026 | 8 participants / 2 instrumented objects | 3D contact and force estimation | [Paper](https://arxiv.org/abs/2608.13014) | [Site](https://siplab.org/projects/EgoPHI) |
-| EMPIRE-651K | 2026 | 650,910 windows / 111 tasks | Bimanual hand-motion forecasting | [Paper](https://arxiv.org/abs/2608.22449) | [GitHub](https://github.com/wangwen-banban/EMPIRE) |
+| EMPIRE-651K | 2026 | 650,910 windows / 111 tasks | Bimanual hand-motion forecasting | [Paper](https://arxiv.org/abs/2608.22449) | [GitHub](https://github.com/wangwen-banban/EMPIRE) · [HF](https://huggingface.co/datasets/LBanBan/EMPIRE-651K) |
 | EgoAffordance | 2026 | 204K episodes / 17.2M affordances | Visual, grasp, trajectory affordances | [Paper](https://arxiv.org/abs/2608.05215) | [Site](https://ojh6404.github.io/vlaff/) |
+| Humyn Labs APAC Egocentric Stereo (Labeled) | 2026 | 12 clips / ~12 min | Stereo-depth HOI, action labels | N/A | [HF](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled) |
+| Humyn Labs Egocentric 3-Camera Array | 2026 | 3 tasks / ~61 min / 3 independently clocked views | Bimanual manipulation, video + IMU fusion | N/A | [HF](https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array) |
 | H-Tac | 2026 | 160 h / 135K episodes | Tactile-action pretraining | [Paper](https://arxiv.org/abs/2607.01067) | N/A |
 | EPIC-Contact | 2026 | 2.3K clips / 62.3K frames | In-the-wild 3D hand-object contact | [Paper](https://arxiv.org/abs/2606.30598) | [Site](https://sid2697.github.io/epic-contact/) |
 | HT-Bench | 2026 | 10M RGB / 7.8M tactile frames | Full-hand tactile representation | [Paper](https://arxiv.org/abs/2606.19161) | N/A |
@@ -958,6 +1025,18 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - [⭐️] **EgoDex** (2025) — 829 h / 30K trajectories; Dexterous manipulation, pose.
   [![arXiv](https://img.shields.io/badge/arXiv-2505.11709-b31b1b.svg)](https://arxiv.org/abs/2505.11709) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/apple-aiml-research/ml-egodex)
 
+- **Akuma London Car Service (Stereo)** (2026) — Head-mounted global-shutter stereo fisheye video (2×1920×1080 @ 30 fps) of professional mechanics doing real car-service work, with per-headset calibration. The IMU samples at ~474 Hz on the headset. The released LeRobot sample averages accelerometer and gyroscope readings per video frame (30 Hz). The sample includes one dental-hygiene pilot episode and uses CC BY-NC 4.0. The full collection has a separate commercial licence.
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://akumalondon.com) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/akumalondon/egocentric-car-service-stereo-sample)
+
+- **MT-HOI** (2026) — Time-aligned egocentric vision, bimanual tactile sensing, and optical motion capture across 219 objects. Human annotators combine modalities for frame-level hand–object contact labels and event semantics, covering successful manipulation and simulated failures. Public artifact downloads were not verified.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.07365-b31b1b.svg)](https://arxiv.org/abs/2612.07365) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://gdwang08.github.io/mt-hoi/)
+
+- **DexHLM** (2026) — Synchronized egocentric RGB-D, tactile measurements, body/hand motion, and object trajectories support long-horizon human loco-manipulation and contact prediction. Tactile-guided refinement promotes consistent interactions. Dataset scale and public download were not independently established.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.35954-b31b1b.svg)](https://arxiv.org/abs/2611.35954)
+
+- **Rizlytics Lab Vial Filling & Capping Sample** (2026) — Egocentric lab manipulation (vial filling and capping) in 4K at 59.94 fps with synchronized IMU, hand landmarks (image x, y plus relative depth) and head pose, in LeRobot v3.0 format. Gated sample under an evaluation-only license.
+  [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample)
+
 - **EgoContact** (2026) — Pre-contact egocentric observations paired with semantic intent and pixel-precise contact locations evaluate manipulation priors and affordance transfer across in-the-wild scenes. The project marks code and data as coming soon.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.39167-b31b1b.svg)](https://arxiv.org/abs/2610.39167) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egocontact.github.io/)
 
@@ -967,7 +1046,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - **HumanTouch / SparkArena** (2026) — HumanTouch supplies full-hand tactile manipulation supervision for Spark-0. The companion SparkArena evaluates vision-only simulation and tactile-conditioned real-robot tasks on one dexterous embodiment. Framework code is available; a public HumanTouch corpus download was not verified.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.22342-b31b1b.svg)](https://arxiv.org/abs/2610.22342) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://xsparkai.com/Spark-0) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/XsparkAI/Spark-0)
 
-- **TouchScale** (2026) — Unified capture of egocentric RGB-D, wrist RGB, and dense bimanual tactile measurements across roughly 2K task descriptions in the full corpus. The current gated release contains 100 h, 15,324 episodes, and 929 tasks under CC BY-NC 4.0 and includes 193 textured object meshes. The public card still lists this 100 h package as of November 22, 2026; the complete 500 h release was not verified.
+- **TouchScale** (2026) — Unified capture of egocentric RGB-D, wrist RGB, and dense bimanual tactile measurements across roughly 2K task descriptions in the full corpus. The current gated release contains 100 h, 15,324 episodes, and 929 tasks under CC BY-NC 4.0 and includes 193 textured object meshes. The public card still lists this 100 h package as of December 7, 2026; the complete 500 h release was not verified.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.10288-b31b1b.svg)](https://arxiv.org/abs/2610.10288) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://touch-scale.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/phai-lab/touchscale) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/2077AIDataFoundation/TouchScale)
 
 - **Ego-Exo4D-HM** (2026) — Dense 4D human-motion reconstructions derived from synchronized ego/exo captures in Ego-Exo4D, accompanied by a reconstruction pipeline. Precomputed per-take reconstructions are available on Hugging Face, with installation, download, data-format, and rendering documentation.
@@ -975,12 +1054,6 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - **EXYLOS VR Capture 20h Sample** (2026) — Consumer-VR human demonstrations with synchronized egocentric RGB, audio, headset/camera/body/hand tracking, and temporal annotations in a LeRobot-style package. Publicly accessible inspection sample under a proprietary evaluation license.
   [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/ExylosAi/egocentric-vr-capture-20h-multimodal-sample)
-
-- **Humyn Labs APAC Egocentric Stereo (Labeled)** (2026) — 12 one-minute head-mounted clips of real work across industrial, hospitality, logistics, and retail settings (APAC), with rectified side-by-side stereo RGB (1920×1080 per eye, 30 fps), depth-map videos, hand/head tracking renders, and 248 three-second action segments labeled with verb, object, attributes, and a caption (78 verbs); no audio, IMU, or camera calibration (CC BY 4.0).
-  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled)
-
-- **Humyn Labs Egocentric 3-Camera Array** (2026) — Three ~20-minute household and warehouse tasks (sort & repack, cooking, packing T-shirts) recorded simultaneously from head, left-wrist, and right-wrist cameras (1440×1080, 29.97 fps; 182.6 min of video), each with per-frame timestamps, ~1.6 kHz gyroscope, and ~200 Hz accelerometer; raw sensor data only, with no action labels or camera calibration (CC BY 4.0).
-  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array)
 
 - **EgoSteer / EgoSmith Data** (2026) — The human release provides hand/camera annotations and language for 1,544,579 episodes from eight source datasets, with source video obtained separately. Its companion RealWorld release contains 54,454 teleoperated episodes across 193 tasks with robot head/chest RGB-D. Source-specific human-data licenses and Apache 2.0 robot-data terms apply.
   [![arXiv](https://img.shields.io/badge/arXiv-2607.09701-b31b1b.svg)](https://arxiv.org/abs/2607.09701) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egosteer.github.io/) [![Code](https://img.shields.io/badge/Code-Link-black.svg)](https://github.com/egosteer/egosmith) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/EgoSteer/EgoSteer-Egocentric)
@@ -1012,11 +1085,17 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - **EgoPHI force data** (2026) — Real-world hand–object interaction recordings with dense object contact and force-magnitude reference measurements, plus released simulated per-vertex force annotations for ARCTIC and H2O. Supports sim-to-real evaluation of egocentric force estimation.
   [![arXiv](https://img.shields.io/badge/arXiv-2608.13014-b31b1b.svg)](https://arxiv.org/abs/2608.13014) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://siplab.org/projects/EgoPHI) [![Code](https://img.shields.io/badge/Code-Link-black.svg)](https://github.com/eth-siplab/EgoPHI) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/eth-siplab/EgoPHI)
 
-- **EMPIRE-651K** (2026) — Training windows paired with explicit per-hand manipulation plans for learning manipulation-aware future hand motion. The official EMPIRE repository supplies code and schema documentation and currently marks the dataset as coming soon.
-  [![arXiv](https://img.shields.io/badge/arXiv-2608.22449-b31b1b.svg)](https://arxiv.org/abs/2608.22449) [![Code](https://img.shields.io/badge/Code-Link-black.svg)](https://github.com/wangwen-banban/EMPIRE)
+- **EMPIRE-651K** (2026) — 650,910 training-window identifiers, per-hand captions, and video-derived reference plans from 314,839 EgoDex episodes are released with local fitting code. RGB, motion arrays, camera trajectories, and MANO assets are obtained or reconstructed separately; the package contains training annotations rather than validation/test media.
+  [![arXiv](https://img.shields.io/badge/arXiv-2608.22449-b31b1b.svg)](https://arxiv.org/abs/2608.22449) [![Code](https://img.shields.io/badge/Code-Link-black.svg)](https://github.com/wangwen-banban/EMPIRE) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/LBanBan/EMPIRE-651K)
 
 - **EgoAffordance** (2026) — 204K egocentric manipulation episodes with 5.6M visual affordances and 11.6M grasp and trajectory affordances, automatically extracted in a shared 3D actionable representation for VLAff and robot transfer.
   [![arXiv](https://img.shields.io/badge/arXiv-2608.05215-b31b1b.svg)](https://arxiv.org/abs/2608.05215) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://ojh6404.github.io/vlaff/)
+
+- **Humyn Labs APAC Egocentric Stereo (Labeled)** (2026) — 12 one-minute head-mounted clips of real work across industrial, hospitality, logistics, and retail settings (APAC), with rectified side-by-side stereo RGB (1920×1080 per eye, 30 fps), depth-map videos, hand/head tracking renders, and 248 three-second action segments labeled with verb, object, attributes, and a caption (78 verbs); no audio, IMU, or camera calibration (CC BY 4.0).
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled)
+
+- **Humyn Labs Egocentric 3-Camera Array** (2026) — Three ~20-minute household and warehouse tasks (sort & repack, cooking, packing T-shirts) recorded simultaneously from head, left-wrist, and right-wrist cameras (1440×1080, 29.97 fps; 182.6 min of video), each with per-frame timestamps, ~1.6 kHz gyroscope, and ~200 Hz accelerometer. The cameras use independent clocks. Assuming a common start, their end-of-recording drift spans 19–33 ms. The release provides raw sensor data without action labels or camera calibration (CC BY 4.0).
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://humynlabs.ai/curated-ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/humyn-labs/Egocentric-3-Camera-Array)
 
 - **H-Tac** (2026) — 160 h of egocentric human videos with tactile/action data across 300+ tasks and 135K episodes, introduced for human-centric transferable tactile-action pretraining and future tactile prediction.
   [![arXiv](https://img.shields.io/badge/arXiv-2607.01067-b31b1b.svg)](https://arxiv.org/abs/2607.01067)
@@ -1132,10 +1211,13 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 | Benchmark | Capability | Primary data | Official link | Notes |
 |-----------|------------|--------------|---------------|-------|
+| MT-HOI (2026) | Multimodal contact and manipulation-failure analysis | MT-HOI | [Paper](https://arxiv.org/abs/2612.07365) · [Site](https://gdwang08.github.io/mt-hoi/) | Motion–tactile interaction benchmark; paper/project entry |
+| DexHLM (2026) | Tactile-grounded human–object interaction | DexHLM | [Paper](https://arxiv.org/abs/2611.35954) | Paper-described multimodal interaction dataset |
+| HIVE-Bench (2026) | Patch-level visual representation utility for policies | 24 egocentric bimanual robot tasks / 20 encoders | [Paper](https://arxiv.org/abs/2611.30813) · [Code](https://github.com/KolaKivy/HIVE-Bench) · [HF](https://huggingface.co/datasets/zhengtu666/HIVE-Bench-Data) | Shared-policy adaptation and scaling protocols; data/code available |
 | EgoContact (2026) | Intent-conditioned future contact prediction | EgoContact | [Paper](https://arxiv.org/abs/2610.39167) · [Site](https://egocontact.github.io/) | Physical contact prediction; code/data pending |
 | EgoAIM / Gaze2HOI (2026) | Gaze-conditioned intention and interaction forecasting | EgoAIM / Gaze2HOI | [Paper](https://arxiv.org/abs/2610.27877) · [Site](https://gaze2hoi.github.io/) · [Code](https://github.com/gaze2hoi/Gaze2HOI) · [HF](https://huggingface.co/datasets/gaze2hoi/EgoAIM-Demo) | 11 demo examples available; full benchmark pending |
 | HumanTouch / SparkArena (2026) | Visual–tactile pretraining and dexterous control | HumanTouch / SparkArena | [Paper](https://arxiv.org/abs/2610.22342) · [Site](https://xsparkai.com/Spark-0) · [Code](https://github.com/XsparkAI/Spark-0) | Mixed human/robot resource; framework code available |
-| TouchScale (2026) | Visual–tactile learning, contact-rich manipulation | TouchScale | [Paper](https://arxiv.org/abs/2610.10288) · [Site](https://touch-scale.github.io/) · [Code](https://github.com/phai-lab/touchscale) · [HF](https://huggingface.co/datasets/2077AIDataFoundation/TouchScale) | 100 h gated release; full 500 h release still unverified (Nov 22) |
+| TouchScale (2026) | Visual–tactile learning, contact-rich manipulation | TouchScale | [Paper](https://arxiv.org/abs/2610.10288) · [Site](https://touch-scale.github.io/) · [Code](https://github.com/phai-lab/touchscale) · [HF](https://huggingface.co/datasets/2077AIDataFoundation/TouchScale) | 100 h gated release; full 500 h release still unverified (Dec 7) |
 | EEH-R / N-HOT3D extension (2026) | Event-based bimanual mesh reconstruction | EEH-R / N-HOT3D extension | [Official](https://ryhara.github.io/EventEgoHandsV2/) | Dataset+benchmark |
 | Coherent4D (2026) | Joint continuous 3D interaction-location and full-body pose forecasting | Coherent4D | [Site](https://corrineqiu.github.io/from-where-to-how/) · [Code](https://github.com/CorrineQiu/from-where-to-how) | ~233K time-aligned samples |
 | EgoAffordance / VLAff | Visual, grasp, and trajectory affordance prediction | EgoAffordance | [Site](https://ojh6404.github.io/vlaff/) | Dataset+benchmark |
@@ -1167,6 +1249,10 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 |------|------|-------|-----------|-------|------|
 | ⭐ EgoExoLearn | 2024 | 120 h ego+exo | Procedural, async views | [Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Huang_EgoExoLearn_A_Dataset_for_Bridging_Asynchronous_Ego-_and_Exo-centric_View_CVPR_2024_paper.html) | [GitHub](https://github.com/OpenGVLab/EgoExoLearn) |
 | ⭐ Assembly101 | 2022 | 513 h multiview | Assembly, procedure | [Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Sener_Assembly101_A_Large-Scale_Multi-View_Video_Dataset_for_Understanding_Procedural_Activities_CVPR_2022_paper.html) | [Site](https://assembly-101.github.io/) · [Code](https://github.com/assembly-101/assembly101-download-scripts) · [HF](https://huggingface.co/datasets/cvml-nus/assembly101) |
+| IntentVideo / SayCan+ | 2026 | 832 videos / 3,916 queries | State-aware visual intention grounding | [Paper](https://arxiv.org/abs/2612.05391) | N/A |
+| EgoProof | 2026 | 5,010 MCQs / 242 temporal-localization questions | Procedural hallucination and evidence consistency | [Paper](https://arxiv.org/abs/2612.04816) | [Code](https://github.com/chen-psi/EgoProof) · [HF](https://huggingface.co/datasets/zhhchen/EgoProof) |
+| LIBERO-Ego | 2026 | 2,000 VR human demonstrations / 40 tasks | Human-to-robot manipulation transfer | N/A | [Site](https://libero-ego.github.io/) · [Code](https://github.com/LIBERO-EGO/LIBERO-Ego) · [HF](https://huggingface.co/datasets/LIBERO-Ego/LIBERO-Ego) |
+| EgoLoAF | 2026 | 1,000 h / 128,400 episodes / 1,284 tasks | Human-to-humanoid loco-manipulation | [Paper](https://arxiv.org/abs/2611.32260) | [Site](https://egoloaf.github.io/) · [Repository](https://github.com/EgoLoAF/EgoLoAF-Official) |
 | HEIR | 2026 | 300 annotation sessions / 1,836 episodes / 6,416 subtasks | Intent grounding and human–robot assistance | [Paper](https://arxiv.org/abs/2611.17238) | [Site](https://heir-project.github.io/) · [HF](https://huggingface.co/datasets/Anonymous-HEIR123/HEIR-Dataset) |
 | RoboMoCap | 2026 | 200+ h / 14 participants | Whole-body loco-manipulation learning | [Paper](https://arxiv.org/abs/2611.10994) | [Site](https://bitrobot-foundation.github.io/robomocap/) · [HF](https://huggingface.co/datasets/BitRobot/robomocap) |
 | ToolDex | 2026 | 10,853 trials / 60 task signatures | Creative physical tool use | [Paper](https://arxiv.org/abs/2611.09036) | [Site](https://tooluse-dataset.github.io/) |
@@ -1200,6 +1286,18 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 - [⭐️] **Assembly101** (2022) — 513 h multiview; Assembly, procedure.
   [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://openaccess.thecvf.com/content/CVPR2022/html/Sener_Assembly101_A_Large-Scale_Multi-View_Video_Dataset_for_Understanding_Procedural_Activities_CVPR_2022_paper.html) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://assembly-101.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/assembly-101/assembly101-download-scripts) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/cvml-nus/assembly101)
+
+- **IntentVideo / SayCan+** (2026) — Human-annotated video tasks associate queries with 5,281 object–state groups for intention grounding and context-sensitive assistance. Video-level splits contain 416/208/208 train/validation/test videos. A separate downloadable artifact was not verified.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.05391-b31b1b.svg)](https://arxiv.org/abs/2612.05391)
+
+- **EgoProof** (2026) — IMPACT, EgoOops, and HoloAssist-derived questions test four instruction conditions and dependency-complete accuracy over procedural judgments and supporting visual facts. Public question banks, media, inference, and scoring resources are available.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.04816-b31b1b.svg)](https://arxiv.org/abs/2612.04816) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/chen-psi/EgoProof) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/zhhchen/EgoProof)
+
+- **LIBERO-Ego** (2026) — Quest 3 recordings inside LIBERO scenes pair first-person video, per-frame head camera, and tracked hands. Demonstrations are retained when a fixed hand-to-gripper replay completes the corresponding robot task. The first release provides video and tracking; per-frame simulator state and full scene assets are planned separately.
+  [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://libero-ego.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/LIBERO-EGO/LIBERO-Ego) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/LIBERO-Ego/LIBERO-Ego)
+
+- **EgoLoAF** (2026) — Egocentric human demonstrations with camera poses and hand–object affordances are converted into humanoid trajectories and rendered robot observations for policy learning. The paper reports the full collection; the project currently marks dataset and code release as coming soon.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.32260-b31b1b.svg)](https://arxiv.org/abs/2611.32260) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egoloaf.github.io/) [Repository](https://github.com/EgoLoAF/EgoLoAF-Official)
 
 - **HEIR** (2026) — Pairs human speech, measured gaze, and egocentric context with robot navigation/manipulation execution. The public release provides session annotations in 240 train / 60 test sessions; videos, audio, gaze streams, and robot trajectories are outside this annotation package.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.17238-b31b1b.svg)](https://arxiv.org/abs/2611.17238) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://heir-project.github.io/) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/Anonymous-HEIR123/HEIR-Dataset)
@@ -1286,6 +1384,9 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 | Benchmark | Capability | Primary data | Official link | Notes |
 |-----------|------------|--------------|---------------|-------|
+| IntentVideo / SayCan+ (2026) | State-aware visual intention grounding | IntentVideo / SayCan+ | [Paper](https://arxiv.org/abs/2612.05391) | Intention-grounding benchmark; paper entry |
+| EgoProof (2026) | Procedural hallucination and evidence consistency | EgoProof | [Paper](https://arxiv.org/abs/2612.04816) · [Code](https://github.com/chen-psi/EgoProof) · [HF](https://huggingface.co/datasets/zhhchen/EgoProof) | Questions/media/evaluation released |
+| EgoLoAF (2026) | Human-to-humanoid loco-manipulation | EgoLoAF | [Paper](https://arxiv.org/abs/2611.32260) · [Site](https://egoloaf.github.io/) · [Repository](https://github.com/EgoLoAF/EgoLoAF-Official) | Reported corpus; code/data pending |
 | RoboMoCap (2026) | Whole-body loco-manipulation learning | RoboMoCap | [Paper](https://arxiv.org/abs/2611.10994) · [Site](https://bitrobot-foundation.github.io/robomocap/) · [HF](https://huggingface.co/datasets/BitRobot/robomocap) | Multimodal motion-capture dataset; code pending |
 | ToolDex (2026) | Creative physical tool use | ToolDex | [Paper](https://arxiv.org/abs/2611.09036) · [Site](https://tooluse-dataset.github.io/) | Tool-use dataset; project visualizer and statistics available |
 | MuSTMM (2026) | Sound-triggered mobile manipulation | MuSTMM | [Paper](https://arxiv.org/abs/2610.21429) | Synthetic robot-egocentric resource; release pending |
@@ -1317,7 +1418,16 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 |------|------|-------|-----------|-------|------|
 | ⭐ Ego-Exo4D | 2024 | 1,286+ h ego+exo | Skilled activity, many tasks | [Paper](https://arxiv.org/abs/2311.18259) | [Site](https://ego-exo4d-data.org/) |
 | ⭐ ADT (Aria Digital Twin) | 2023 | 200 seq., 2 scenes | Egocentric 3D perception | [Paper](https://openaccess.thecvf.com/content/ICCV2023/html/Pan_Aria_Digital_Twin_A_New_Benchmark_Dataset_for_Egocentric_3D_ICCV_2023_paper.html) | [Site](https://www.projectaria.com/datasets/adt/) |
+| EIW / EgoNavFlow | 2026 | 16.5 h / 12 wayfinding task types | Multimodal human navigation forecasting | [Paper](https://arxiv.org/abs/2612.07645) | N/A |
+| T4D-Bench / T4D training data | 2026 | 3,250 benchmark QA / ~600K training QA | Dynamic 4D spatial reasoning | [Paper](https://arxiv.org/abs/2612.07012) | [Site](https://allenyidan.github.io/T4D/) · [Repository](https://github.com/allenyidan/T4D) |
+| MURIS-Bench / MURIS-Instruct | 2026 | 186,646 synthetic/scan-derived training examples | Visual-map localization, grounding, and planning | [Paper](https://arxiv.org/abs/2611.41423) | N/A |
+| Retrace | 2026 | 153 ScanNet++ walkthroughs / 8,458 MCQs | Trajectory-level spatial reasoning | [Paper](https://arxiv.org/abs/2611.40471) | N/A |
+| LAPSE | 2026 | 5 indoor scenes / paired illumination traversals | Continual indoor place recognition | [Paper](https://arxiv.org/abs/2611.35750) | N/A |
+| FindEgo-1M / EgoRay | 2026 | 1.16M paired images / 12 wearer types | Cross-view wearer identification and localization | [Paper](https://arxiv.org/abs/2611.34489) | [Site](https://travor278.github.io/EgoRay/) · [Code](https://github.com/Travor278/EgoRay) · [HF](https://huggingface.co/datasets/Travor278/FindEgo-1M) |
+| Clinical3D-Bench / Clinical3D-45K | 2026 | 373 layouts / 3,368 eval QA / 44,750 train QA | Clinical spatial reasoning | [Paper](https://arxiv.org/abs/2611.32094) | [Site](https://clinicalspace.github.io/clinical3d-bench/) · [HF](https://huggingface.co/datasets/clinicalspace/Clinical3D-Bench) |
+| EgoDepth-Bench | 2026 | 941,233 timestamps / 1,155 recordings / 37 sites | Metric depth in egocentric manipulation | [Paper](https://arxiv.org/abs/2611.30734) | [Site](https://egodepth-bench.github.io/) · [Code](https://github.com/Chris004869/EgoDepth-Bench) · [HF](https://huggingface.co/datasets/genrobot2025/EgoDepth-Bench) |
 | EgoPass-Bench | 2026 | 284 smart-glasses clips / 2,201 questions | Wearer-relative passage constraints | [Paper](https://arxiv.org/abs/2611.24995) | N/A |
+| Ropedia Xperience 2 | 2026 | 1,500+ scenes / 131 h collection; 404 scenes released | Scene-aligned human activity and real-to-sim | [Paper](https://arxiv.org/abs/2611.17060) | [Site](https://ropedia.com/xperience/2-research) · [HF](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2) |
 | Spatial Foundry | 2026 | 5,280 furnished 3D scene configurations | Multiview geometry and persistent scene state | [Paper](https://arxiv.org/abs/2611.17318) | [Site](https://ranolabs.com/Blog/spatial-foundry) |
 | HOLIWORLD-Data / HOLIWORLD-Bench | 2026 | ~100 captured scenes / ~80K training QA | World-grounded spatial and temporal understanding | [Paper](https://arxiv.org/abs/2610.26549) | [Site](https://ropedia.github.io/holi-world/) · [Repository](https://github.com/Ropedia/holi-world) |
 | EgoLynx | 2026 | 10K h web video / 2,000 robot-navigation clips | Human-video pretraining for robot navigation | [Paper](https://arxiv.org/abs/2610.18373) | N/A |
@@ -1348,8 +1458,35 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - [⭐️] **ADT (Aria Digital Twin)** (2023) — 200 seq., 2 scenes; Egocentric 3D perception.
   [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://openaccess.thecvf.com/content/ICCV2023/html/Pan_Aria_Digital_Twin_A_New_Benchmark_Dataset_for_Egocentric_3D_ICCV_2023_paper.html) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://www.projectaria.com/datasets/adt/) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/projectaria/aria-digital-twin)
 
+- **EIW / EgoNavFlow** (2026) — Egocentric Indoor Wayfinding recordings pair first-person video, eye gaze, and head-pose history across familiar routes and self-directed room/object search. Introduced with probabilistic head-motion forecasting; dataset details are documented in the paper.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.07645-b31b1b.svg)](https://arxiv.org/abs/2612.07645)
+
+- **T4D-Bench / T4D training data** (2026) — Ten tasks span six dimensions of temporal spatial reasoning, including moving objects, observers, and paired ego/allocentric transformations. Native geometry grounds answers across outdoor and egocentric sources. The public repository currently documents the benchmark; the dataset link remains marked TBD.
+  [![arXiv](https://img.shields.io/badge/arXiv-2612.07012-b31b1b.svg)](https://arxiv.org/abs/2612.07012) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://allenyidan.github.io/T4D/) [Repository](https://github.com/allenyidan/T4D)
+
+- **MURIS-Bench / MURIS-Instruct** (2026) — Continuous-coordinate tasks assess ego-to-map localization, spatial language grounding, and route planning. Geometrically verified map supervision combines synthetic and scanned indoor environments for metric spatial reasoning; public downloads were not verified.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.41423-b31b1b.svg)](https://arxiv.org/abs/2611.41423)
+
+- **Retrace** (2026) — Human-reviewed place identities, visit order, and observed transitions form a shared reference trace across seven tasks. Evaluates intermediate place/routing/revisit predictions alongside final answers, with a scene-disjoint test split.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.40471-b31b1b.svg)](https://arxiv.org/abs/2611.40471)
+
+- **LAPSE** (2026) — Quadruped egocentric recordings include light/dark traversals in four scenes and a light-only corridor. Poses are relocalized to prior LiDAR maps, supporting scene/illumination generalization and continual place recognition. Dataset and evaluation code are announced for release.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.35750-b31b1b.svg)](https://arxiv.org/abs/2611.35750)
+
+- **FindEgo-1M / EgoRay** (2026) — Real and simulated synchronized ego/exo pairs cover humans, robots, vehicles, animals, and drones across 17 domains and 111 test settings. Supports wearer segmentation, absence prediction, and mutual camera localization. Author code and a gated dataset repository are available.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.34489-b31b1b.svg)](https://arxiv.org/abs/2611.34489) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://travor278.github.io/EgoRay/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/Travor278/EgoRay) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/Travor278/FindEgo-1M)
+
+- **Clinical3D-Bench / Clinical3D-45K** (2026) — Synthetic hospital-room walkthroughs test equipment identity, patient-relative frames, routing, and clearances across eight question types. The released evaluation package contains 569 short videos with scene-derived answers; paired states probe response to changed geometry.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.32094-b31b1b.svg)](https://arxiv.org/abs/2611.32094) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://clinicalspace.github.io/clinical3d-bench/) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/clinicalspace/Clinical3D-Bench)
+
+- **EgoDepth-Bench** (2026) — Six calibrated head-mounted RGB views paired with fisheye reference depth and validity masks support environment-held-out metric-depth evaluation. Public shards, a starter archive, evaluator, baseline runners, and training recipe are provided.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.30734-b31b1b.svg)](https://arxiv.org/abs/2611.30734) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egodepth-bench.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/Chris004869/EgoDepth-Bench) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/genrobot2025/EgoDepth-Bench)
+
 - **EgoPass-Bench** (2026) — Ray-Ban Meta Gen 2 recordings support five tasks spanning object motion, interaction judgments, and discovery of entities that affect passage without a supplied target. Evaluates the link between perceived motion and action-relevant spatial constraints.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.24995-b31b1b.svg)](https://arxiv.org/abs/2611.24995)
+
+- **Ropedia Xperience 2** (2026) — Scans align 3D environments with egocentric motion capture and semantic annotations. The current expanded repository indexes 404 scenes, 419 mapping captures, and 1,033 motion-capture recordings, distinct from the paper’s 1,500+ scenes and 4,000+ recordings.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.17060-b31b1b.svg)](https://arxiv.org/abs/2611.17060) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://ropedia.com/xperience/2-research) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/ropedia-ai/Ropedia-Xperience-2)
 
 - **Spatial Foundry** (2026) — Editable residential scenes align floor plans, perspective/panoramic RGB, metric depth, point clouds, meshes, 3D boxes, and camera trajectories with video. Supports controlled viewpoint and object-state changes; the project offers video and point-cloud previews. Synthetic, multiview resource rather than ego-only recordings.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.17318-b31b1b.svg)](https://arxiv.org/abs/2611.17318) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://ranolabs.com/Blog/spatial-foundry)
@@ -1426,6 +1563,19 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 
 | Benchmark | Capability | Primary data | Official link | Notes |
 |-----------|------------|--------------|---------------|-------|
+| EIW / EgoNavFlow (2026) | Multimodal human navigation forecasting | EIW / EgoNavFlow | [Paper](https://arxiv.org/abs/2612.07645) | Paper-described wayfinding dataset |
+| T4D-Bench / T4D training data (2026) | Dynamic 4D spatial reasoning | T4D-Bench / T4D training data | [Paper](https://arxiv.org/abs/2612.07012) · [Site](https://allenyidan.github.io/T4D/) · [Repository](https://github.com/allenyidan/T4D) | Mixed outdoor/ego sources; benchmark download pending |
+| MEANDER-bench / MEANDER-data (2026) | Cross-view 3D trajectory understanding | 12K QA / 120K labeled videos | [Paper](https://arxiv.org/abs/2612.02737) | Synthetic + real Ego-Exo4D; code/data announced |
+| MURIS-Bench / MURIS-Instruct (2026) | Visual-map localization, grounding, and planning | MURIS-Bench / MURIS-Instruct | [Paper](https://arxiv.org/abs/2611.41423) | Map-centric mixed-source resource; paper entry |
+| Retrace (2026) | Trajectory-level spatial reasoning | Retrace | [Paper](https://arxiv.org/abs/2611.40471) | ScanNet++-derived walkthrough benchmark |
+| RPX (Robot Perception X) (2026) | Perception robustness across scene phases | 100 scenes / 6 tasks / ego + RGB-D views | [Paper](https://arxiv.org/abs/2611.38184) · [Site](https://irvlutd.github.io/RPX) · [Code](https://github.com/IRVLUTD/RPX) · [HF](https://huggingface.co/datasets/IRVLUTD/RPX) | Before/during/after manipulation; dataset and toolkit public |
+| SpatialToM (2026) | Perspective, belief, and collaborative action reasoning | 1,172 questions / 14 task types in VirtualHome | [Paper](https://arxiv.org/abs/2611.36849) · [Site](https://spatialtom-bench.github.io/) | Synthetic multi-agent benchmark; code/data pending |
+| LAPSE (2026) | Continual indoor place recognition | LAPSE | [Paper](https://arxiv.org/abs/2611.35750) | Robot-egocentric dataset; release announced |
+| EmbodiedExploreBench / EmbodiedExploreGym (2026) | Exploration, interaction, and persistent task memory | 307 tasks / 12 task types / 11 scenes | [Paper](https://arxiv.org/abs/2611.36464) | UnrealZoo first-person simulation environment; paper entry |
+| FindEgo-1M / EgoRay (2026) | Cross-view wearer identification and localization | FindEgo-1M / EgoRay | [Paper](https://arxiv.org/abs/2611.34489) · [Site](https://travor278.github.io/EgoRay/) · [Code](https://github.com/Travor278/EgoRay) · [HF](https://huggingface.co/datasets/Travor278/FindEgo-1M) | Paired-image ego/exo extension; gated data |
+| QK-Bench (2026) | Quantitative kinematic reasoning | 379 videos / 2,341 QA / 17 tasks | [Paper](https://arxiv.org/abs/2611.33991) | Object, camera-motion, and multi-object relations; mixed-video extension |
+| Clinical3D-Bench / Clinical3D-45K (2026) | Clinical spatial reasoning | Clinical3D-Bench / Clinical3D-45K | [Paper](https://arxiv.org/abs/2611.32094) · [Site](https://clinicalspace.github.io/clinical3d-bench/) · [HF](https://huggingface.co/datasets/clinicalspace/Clinical3D-Bench) | Synthetic hospital walkthrough evaluation released |
+| EgoDepth-Bench (2026) | Metric depth in egocentric manipulation | EgoDepth-Bench | [Paper](https://arxiv.org/abs/2611.30734) · [Site](https://egodepth-bench.github.io/) · [Code](https://github.com/Chris004869/EgoDepth-Bench) · [HF](https://huggingface.co/datasets/genrobot2025/EgoDepth-Bench) | Calibrated multiview RGB/depth release |
 | EgoPass-Bench (2026) | Wearer-relative passage constraints | EgoPass-Bench | [Paper](https://arxiv.org/abs/2611.24995) | Paper-described real-world passage benchmark |
 | HOLIWORLD-Data / HOLIWORLD-Bench (2026) | World-grounded spatial and temporal understanding | HOLIWORLD-Data / HOLIWORLD-Bench | [Paper](https://arxiv.org/abs/2610.26549) · [Site](https://ropedia.github.io/holi-world/) · [Repository](https://github.com/Ropedia/holi-world) | Dataset/model announced; informational repository |
 | HabitatGS-LN / ScaleNav (2026) | Language-conditioned local navigation | 157 episodes / 45 held-out InteriorGS scenes | [Paper](https://arxiv.org/abs/2610.25690) · [Site](https://zju3dv.github.io/ScaleNav/) · [Code](https://github.com/MachEmbodied/ScaleNav) | Photorealistic simulation benchmark |
@@ -1477,6 +1627,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - [Awesome-Egocentric](https://github.com/EgoAlpha/Awesome-Egocentric)
 - [awesome-egocentric-vision](https://github.com/Sid2697/awesome-egocentric-vision)
 - [Awesome-Egocentric-and-Exocentric-Vision](https://github.com/ayiyayi/Awesome-Egocentric-and-Exocentric-Vision)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — broader robotics guide with links to egocentric and ego-exo datasets.
 
 ## 🤝 Contributing
 
