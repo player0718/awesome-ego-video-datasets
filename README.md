@@ -1640,6 +1640,8 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - [awesome-egocentric-vision](https://github.com/Sid2697/awesome-egocentric-vision)
 - [Awesome-Egocentric-and-Exocentric-Vision](https://github.com/ayiyayi/Awesome-Egocentric-and-Exocentric-Vision)
 - [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — broader robotics guide with links to egocentric and ego-exo datasets.
+- [Awesome VLA](https://github.com/yueen-ma/Awesome-VLA) — companion reading list for the survey on vision-language-action models for embodied AI.
+- [Awesome VLA for Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics) — robotics VLA papers, datasets and benchmarks, including EgoVLA and EgoScale.
 
 ## 🤝 Contributing
 
