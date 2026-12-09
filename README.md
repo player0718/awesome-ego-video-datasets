@@ -944,9 +944,9 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 |------|------|-------|-----------|-------|------|
 | ⭐ HOI4D | 2022 | 2.4M frames / 4K seq. | 4D HOI | [Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Liu_HOI4D_A_4D_Egocentric_Dataset_for_Category-Level_Human-Object_Interaction_CVPR_2022_paper.html) | [Site](https://hoi4d.github.io/) |
 | ⭐ EgoDex | 2025 | 829 h / 30K trajectories | Dexterous manipulation, pose | [Paper](https://arxiv.org/abs/2505.11709) | [GitHub](https://github.com/apple-aiml-research/ml-egodex) |
-| Rizlytics Lab Vial Filling & Capping Sample | 2026 | 2 episodes / 7 min 47 s | Lab manipulation: vial filling and capping | N/A | [HF](https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample) |
 | MT-HOI | 2026 | ~100 h / 1,800 episodes / 454 tasks | Multimodal contact and manipulation-failure analysis | [Paper](https://arxiv.org/abs/2612.07365) | [Site](https://gdwang08.github.io/mt-hoi/) |
 | DexHLM | 2026 | Multimodal whole-body loco-manipulation | Tactile-grounded human–object interaction | [Paper](https://arxiv.org/abs/2611.35954) | N/A |
+| Rizlytics Lab Vial Filling & Capping Sample | 2026 | 2 episodes / 7 min 47 s | Lab manipulation: vial filling and capping | N/A | [HF](https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample) |
 | EgoContact | 2026 | 22.5K verified interaction events | Intent-conditioned future contact prediction | [Paper](https://arxiv.org/abs/2610.39167) | [Site](https://egocontact.github.io/) |
 | EgoAIM / Gaze2HOI | 2026 | 4 interaction phases / 11 public demo examples | Gaze-conditioned intention and interaction forecasting | [Paper](https://arxiv.org/abs/2610.27877) | [Site](https://gaze2hoi.github.io/) · [Code](https://github.com/gaze2hoi/Gaze2HOI) · [HF](https://huggingface.co/datasets/gaze2hoi/EgoAIM-Demo) |
 | HumanTouch / SparkArena | 2026 | 1,000 h tactile human manipulation (paper) | Visual–tactile pretraining and dexterous control | [Paper](https://arxiv.org/abs/2610.22342) | [Site](https://xsparkai.com/Spark-0) · [Code](https://github.com/XsparkAI/Spark-0) |
@@ -1010,14 +1010,14 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - [⭐️] **EgoDex** (2025) — 829 h / 30K trajectories; Dexterous manipulation, pose.
   [![arXiv](https://img.shields.io/badge/arXiv-2505.11709-b31b1b.svg)](https://arxiv.org/abs/2505.11709) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/apple-aiml-research/ml-egodex)
 
-- **Rizlytics Lab Vial Filling & Capping Sample** (2026) — Egocentric lab manipulation (vial filling and capping) in 4K at 59.94 fps with synchronized IMU, hand landmarks (image x, y plus relative depth) and head pose, in LeRobot v3.0 format. Gated sample under an evaluation-only license.
-  [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample)
-
 - **MT-HOI** (2026) — Time-aligned egocentric vision, bimanual tactile sensing, and optical motion capture across 219 objects. Human annotators combine modalities for frame-level hand–object contact labels and event semantics, covering successful manipulation and simulated failures. Public artifact downloads were not verified.
   [![arXiv](https://img.shields.io/badge/arXiv-2612.07365-b31b1b.svg)](https://arxiv.org/abs/2612.07365) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://gdwang08.github.io/mt-hoi/)
 
 - **DexHLM** (2026) — Synchronized egocentric RGB-D, tactile measurements, body/hand motion, and object trajectories support long-horizon human loco-manipulation and contact prediction. Tactile-guided refinement promotes consistent interactions. Dataset scale and public download were not independently established.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.35954-b31b1b.svg)](https://arxiv.org/abs/2611.35954)
+
+- **Rizlytics Lab Vial Filling & Capping Sample** (2026) — Egocentric lab manipulation (vial filling and capping) in 4K at 59.94 fps with synchronized IMU, hand landmarks (image x, y plus relative depth) and head pose, in LeRobot v3.0 format. Gated sample under an evaluation-only license.
+  [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/Rizlytics/lab-vial-filling-capping-sample)
 
 - **EgoContact** (2026) — Pre-contact egocentric observations paired with semantic intent and pixel-precise contact locations evaluate manipulation priors and affordance transfer across in-the-wild scenes. The project marks code and data as coming soon.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.39167-b31b1b.svg)](https://arxiv.org/abs/2610.39167) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egocontact.github.io/)
@@ -1603,6 +1603,7 @@ Sorted newest to oldest, with flagship surveys and corpus papers highlighted fir
 - [Awesome-Egocentric](https://github.com/EgoAlpha/Awesome-Egocentric)
 - [awesome-egocentric-vision](https://github.com/Sid2697/awesome-egocentric-vision)
 - [Awesome-Egocentric-and-Exocentric-Vision](https://github.com/ayiyayi/Awesome-Egocentric-and-Exocentric-Vision)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — broader robotics guide with links to egocentric and ego-exo datasets.
 
 ## 🤝 Contributing
 
