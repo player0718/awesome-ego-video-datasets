@@ -836,6 +836,7 @@ For a general introduction, see the [survey by Li et al.](#survey-egocentric-vis
 
 | Name | Date | Scale | Key tasks | Paper | Link |
 | --- | --- | --- | --- | --- | --- |
+| ⭐ EgoActionBench | 2026-11-02 | 1,407 videos / 41,132 action annotations | Atomic action captioning and temporal localization | [Paper](https://arxiv.org/abs/2611.03646) | [Site](https://egoaction-bench.github.io/) · [Code](https://github.com/player0718/EgoActionBench) · [HF](https://huggingface.co/datasets/play0718/EgoActionBench) |
 | ⭐ Ego-Exo4D | 2024-06 | 1,286+ h ego+exo | Skilled activity, many tasks | [Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Grauman_Ego-Exo4D_Understanding_Skilled_Human_Activity_from_First-_and_Third-Person_Perspectives_CVPR_2024_paper.html) · [arXiv](https://arxiv.org/abs/2311.18259) | [Site](https://ego-exo4d-data.org/) |
 | ⭐ EPIC-KITCHENS-100 | 2021-10-20 | 100 h / 90K segments | Action recognition, many | [Paper](https://link.springer.com/article/10.1007/s11263-021-01531-2) | [Site](https://epic-kitchens.github.io/) |
 | EgoPVA | 2026-12-02 | 220 recordings / 23.9 h | Precise visual-attention event understanding | [Paper](https://arxiv.org/abs/2612.04747) | N/A |
@@ -843,7 +844,6 @@ For a general introduction, see the [survey by Li et al.](#survey-egocentric-vis
 | EgoCaptioner | 2026-11-19 | 50K training examples / 8 source datasets | Time-aligned fine-grained action captioning | [Paper](https://arxiv.org/abs/2611.26380) | [Code](https://github.com/cactusqq/EgoCaptioner) |
 | HumanCOIN | 2026-11-19 | 12,500 h target / 463.82 h catalogued on Nov 21 | Intent-aware multimodal manipulation pretraining | [Paper](https://arxiv.org/abs/2611.26434) | [Site](https://flagopen.github.io/HumanCOIN/) · [Code](https://github.com/FlagOpen/HumanCOIN) · [Data](https://flagopen.github.io/HumanCOIN-DataManager) |
 | BiScopeCap-100K | 2026-11-11 | ~100K video-level captions | Hand-role-aware sub-action understanding | [Paper](https://arxiv.org/abs/2611.16056) | [Site](https://andrewjohngilbert.github.io/BiScopeNet/) · [Repository](https://github.com/SadeghRahmaniB/biscopenet) |
-| EgoActionBench (dense action captioning) | 2026-11-02 | 1,407 videos / 41,132 action annotations | Atomic action captioning and temporal localization | [Paper](https://arxiv.org/abs/2611.03646) | [Site](https://egoaction-bench.github.io/) · [Code](https://github.com/player0718/EgoActionBench) · [HF](https://huggingface.co/datasets/play0718/EgoActionBench) |
 | MotorSense | 2026-10-30 | 100 h paper corpus / 70.4 h public package | Video–EMG action representation learning | [Paper](https://arxiv.org/abs/2610.41127) | [Site](https://www.cs.umd.edu/~edessale/motorsense/) · [Code](https://github.com/edess442/MotorSense) · [HF](https://huggingface.co/datasets/edessa/motorsense) |
 | Egocentric Tennis (Tennis Vision) | 2026-10-27 | Ego + 5 allocentric views / 7 prediction tasks | Dynamic sports perception and anticipation | [Paper](https://arxiv.org/abs/2610.37619) | [Site](https://tennis-vision.csail.mit.edu/) |
 | SOMA | 2026-10-26 | 1,632 human-verified questions | Fine-grained body-motion understanding | [Paper](https://arxiv.org/abs/2610.36384) | [Site](https://cnai.epfl.ch/soma) · [Repository](https://github.com/amathislab/soma) |
@@ -895,6 +895,9 @@ For a general introduction, see the [survey by Li et al.](#survey-egocentric-vis
 
 ### Entries
 
+- [⭐️] **EgoActionBench** (2026-11-02) — Human-refined English annotations locate atomic actions on left-hand, right-hand, and bimanual timelines, with structured verb, object, tool, and motion references. The benchmark evaluates semantic fidelity, timing, and action precision/recall. Videos and JSONL annotations are hosted on Hugging Face; access follows the dataset-page conditions.
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.03646-b31b1b.svg)](https://arxiv.org/abs/2611.03646) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egoaction-bench.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/player0718/EgoActionBench) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/play0718/EgoActionBench)
+
 - [⭐️] **Ego-Exo4D** (2024-06)<a name="resource-ego-exo4d"></a> — 1,286+ h of paired first- and third-person skilled activity with multiview geometry and a broad benchmark suite.
   [![Paper](https://img.shields.io/badge/Paper-Link-b31b1b.svg)](https://openaccess.thecvf.com/content/CVPR2024/html/Grauman_Ego-Exo4D_Understanding_Skilled_Human_Activity_from_First-_and_Third-Person_Perspectives_CVPR_2024_paper.html) [![arXiv](https://img.shields.io/badge/arXiv-2311.18259-b31b1b.svg)](https://arxiv.org/abs/2311.18259) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://ego-exo4d-data.org/)
 
@@ -915,9 +918,6 @@ For a general introduction, see the [survey by Li et al.](#survey-egocentric-vis
 
 - **BiScopeCap-100K** (2026-11-11) — Derived egocentric captions jointly describe high-level actions, left/right-hand roles, manipulated objects, and spatial grounding metadata. Introduced with BiScopeNet for sub-action recognition; the project announces dataset, derived annotations, and curation scripts upon acceptance.
   [![arXiv](https://img.shields.io/badge/arXiv-2611.16056-b31b1b.svg)](https://arxiv.org/abs/2611.16056) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://andrewjohngilbert.github.io/BiScopeNet/) [Repository](https://github.com/SadeghRahmaniB/biscopenet)
-
-- **EgoActionBench (dense action captioning)** (2026-11-02) — Human-refined English annotations locate atomic actions on left-hand, right-hand, and bimanual timelines, with structured verb, object, tool, and motion references. The benchmark evaluates semantic fidelity, timing, and action precision/recall. Videos and JSONL annotations are hosted on Hugging Face; access follows the dataset-page conditions.
-  [![arXiv](https://img.shields.io/badge/arXiv-2611.03646-b31b1b.svg)](https://arxiv.org/abs/2611.03646) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://egoaction-bench.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/player0718/EgoActionBench) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/play0718/EgoActionBench)
 
 - **MotorSense** (2026-10-30) — Unscripted manipulation with synchronized egocentric video, bimanual EMG/IMU, and audio. The current package reports 370 recordings, 70.4 h, 5,209 action segments, and 4,700 contact intervals; code provides loaders and representation-learning recipes.
   [![arXiv](https://img.shields.io/badge/arXiv-2610.41127-b31b1b.svg)](https://arxiv.org/abs/2610.41127) [![Site](https://img.shields.io/badge/Site-Link-blue.svg)](https://www.cs.umd.edu/~edessale/motorsense/) [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/edess442/MotorSense) [![🤗](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow.svg)](https://huggingface.co/datasets/edessa/motorsense)
@@ -1071,6 +1071,7 @@ For a general introduction, see the [survey by Li et al.](#survey-egocentric-vis
 
 | Benchmark | Capability | Primary data | Official link | Notes |
 | --- | --- | --- | --- | --- |
+| ⭐ EgoActionBench (2026-11-02) | Atomic action captioning and temporal localization | EgoActionBench | [Paper](https://arxiv.org/abs/2611.03646) · [Site](https://egoaction-bench.github.io/) · [Code](https://github.com/player0718/EgoActionBench) · [HF](https://huggingface.co/datasets/play0718/EgoActionBench) | Separate timelines for left-hand, right-hand, and bimanual actions |
 | ⭐ Ego-Exo4D (2024-06) | Ego–exo skill understanding, many tasks | Ego-Exo4D | [Site](https://ego-exo4d-data.org/) | Suite |
 | ⭐ EPIC-KITCHENS-100 (2021-10-20) | Action recognition, detection, anticipation, … | EPIC-KITCHENS-100 | [Site](https://epic-kitchens.github.io/) | Suite |
 | EgoPVA (2026-12-02) | Precise visual-attention event understanding | EgoPVA | [Paper](https://arxiv.org/abs/2612.04747) | New capture + AEA annotations; download not verified |
@@ -1078,7 +1079,6 @@ For a general introduction, see the [survey by Li et al.](#survey-egocentric-vis
 | EgoCARBS (2026-11-25) | Kitchen action recognition, detection, anticipation | EgoCARBS | [Paper](https://arxiv.org/abs/2611.33565) · [Site](https://saif-mahmud.github.io/projects/ego-carbs) | Multimodal kitchen benchmark; release pending |
 | PhysCapBench (2026-11-12) | Physically grounded caption accuracy and coverage | 1,500 human-verified video sequences | [Paper](https://arxiv.org/abs/2611.16424) · [Site](https://hfwang2001.github.io/physcapbench-site/) | Mixed third-person, egocentric manipulation, and handheld-gripper footage |
 | BiScopeCap-100K (2026-11-11) | Hand-role-aware sub-action understanding | BiScopeCap-100K | [Paper](https://arxiv.org/abs/2611.16056) · [Site](https://andrewjohngilbert.github.io/BiScopeNet/) · [Repository](https://github.com/SadeghRahmaniB/biscopenet) | Data and curation release announced upon acceptance |
-| EgoActionBench (dense action captioning) (2026-11-02) | Atomic action captioning and temporal localization | EgoActionBench (dense action captioning) | [Paper](https://arxiv.org/abs/2611.03646) · [Site](https://egoaction-bench.github.io/) · [Code](https://github.com/player0718/EgoActionBench) · [HF](https://huggingface.co/datasets/play0718/EgoActionBench) | Dense action captioning benchmark; distinct from EgoACT generation evaluation |
 | Egocentric Tennis (Tennis Vision) (2026-10-27) | Dynamic sports perception and anticipation | Egocentric Tennis (Tennis Vision) | [Paper](https://arxiv.org/abs/2610.37619) · [Site](https://tennis-vision.csail.mit.edu/) | Paired ego/exo sports recordings; paper-described dataset |
 | SOMA (2026-10-26) | Fine-grained body-motion understanding | SOMA | [Paper](https://arxiv.org/abs/2610.36384) · [Site](https://cnai.epfl.ch/soma) · [Repository](https://github.com/amathislab/soma) | Questions/training resource announced; source videos separate |
 | FPV-CRASH (2026-10-14) | Offline crash-moment localization | FPV-CRASH | [Paper](https://arxiv.org/abs/2610.19785) | Drone-view extension; clip-level split is not source-disjoint |
