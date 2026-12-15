@@ -5,7 +5,7 @@
 **📜 A Curated List of Egocentric (First-Person) Video Datasets, Benchmarks, and Tools**
 
 <p align="center">
-  <img src="banner.png" alt="Awesome Egocentric Video Datasets" width="100%">
+  <img src="banner.svg" alt="First-person view of hands building a toy house, surrounded by icons for the eight research themes" width="100%">
 </p>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
