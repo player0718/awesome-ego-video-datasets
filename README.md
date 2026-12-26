@@ -1825,6 +1825,7 @@ For a general introduction, see the [survey by Li et al.](#survey-egocentric-vis
 | Open-AoE Toolchain | Smartphone capture, reconstruction, visualization, retargeting, and model-ready conversion for Open-AoE. | [GitHub](https://github.com/ant-research/Open-AoE) |
 | Ego-OSCAR | Open-hardware stereo-inertial capture device and recording stack with a sub-$200 bill of materials. | [Paper](https://arxiv.org/abs/2608.08285) |
 | ego-stereo-cn-v1-tools | Loading + timing verification for the ego-stereo-cn-v1 LeRobot v3 stereo+IMU sample (hardware-synced). | [GitHub](https://github.com/TateZhouSiu/ego-stereo-cn-v1-tools) |
+| LeRobot dataset check | Command-line and browser checks for LeRobot v2.1/v3 datasets (not ego-only): computed timestamps, idle stretches, duplicate episodes, missing instructions. | [GitHub](https://github.com/GOG5252/lerobot-dataset-check) |
 | AssemblyHands Toolkit | Official toolkit for the AssemblyHands benchmark. | [GitHub](https://github.com/facebookresearch/assemblyhands-toolkit) |
 | TREK-150 Toolkit | Toolkit for the TREK-150 egocentric tracking benchmark. | [GitHub](https://github.com/matteo-dunnhofer/fpv-tracking-toolkit) |
 
